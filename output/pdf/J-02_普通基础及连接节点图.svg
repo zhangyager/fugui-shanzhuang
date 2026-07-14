@@ -1,0 +1,379 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="2383.937007874016" height="1683.7795275590554" preserveAspectRatio="xMinYMin meet" viewBox="0 0 2383 1683" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="2383.937007874016" height="1683.7795275590554"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-1683)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="2383.937007874016" height="1683.7795275590554" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 0; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="666.1417322834646" y="694.4881889763781" style="font-family: FenceCN; font-size: 38px;fill: rgb(95%,78%,76%); stroke:none;" transform="translate(0,1388) scale(1,-1)">报审深化图 - 非施工版</text>
+			<rect x="28.34645669291339" y="28.34645669291339" width="2327.2440944881896" height="1627.0866141732286" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 1; fill: none; fill-rule: evenodd;"/>
+			<rect x="36.85039370078741" y="36.85039370078741" width="2310.2362204724413" height="1610.0787401574805" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.35; fill: none; fill-rule: evenodd;"/>
+			<path d="M 36.850394,155.905512 L 2347.086614,155.905512 Z" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.8;"/>
+			<text x="70.86614173228347" y="1612.913385826772" style="font-family: FenceCN; font-size: 16.6px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,3225) scale(1,-1)">西戈壁镇围栏施工深化图</text>
+			<text x="70.86614173228347" y="1584.5669291338584" style="font-family: FenceCN; font-size: 11.6px;fill: rgb(11%,43%,31%); stroke:none;" transform="translate(0,3169) scale(1,-1)">普通基础及连接节点图</text>
+			<text x="2230.570866141733" y="1612.913385826772" style="font-family: FenceCN; font-size: 7.5px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,3225) scale(1,-1)">依据：围栏施工合同V0.7</text>
+			<text x="2200.570866141733" y="1584.5669291338584" style="font-family: FenceCN; font-size: 7.5px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,3169) scale(1,-1)">场址：沙湾市西戈壁镇向北约10km</text>
+			<rect x="1658.2677165354332" y="36.85039370078741" width="688.8188976377958" height="119.05511811023624" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.55; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<path d="M 1658.267717,76.535433 L 2347.086614,76.535433 Z" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.35;"/>
+			<path d="M 1658.267717,116.220472 L 2347.086614,116.220472 Z" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.35;"/>
+			<path d="M 1834.015748,36.850394 L 1834.015748,155.905512 Z" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.35;"/>
+			<path d="M 2015.433071,36.850394 L 2015.433071,155.905512 Z" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.35;"/>
+			<path d="M 2148.661417,36.850394 L 2148.661417,155.905512 Z" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.35;"/>
+			<text x="1666.7716535433074" y="128.9763779527559" style="font-family: FenceCN; font-size: 6.5px;fill: rgb(42%,46%,50%); stroke:none;" transform="translate(0,257) scale(1,-1)">项目</text>
+			<text x="1712.1259842519687" y="128.9763779527559" style="font-family: FenceCN; font-size: 7.0px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,257) scale(1,-1)">西戈壁镇围栏工程</text>
+			<text x="1842.5196850393702" y="128.9763779527559" style="font-family: FenceCN; font-size: 6.5px;fill: rgb(42%,46%,50%); stroke:none;" transform="translate(0,257) scale(1,-1)">图名</text>
+			<text x="1887.8740157480318" y="128.9763779527559" style="font-family: FenceCN; font-size: 6.6px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,257) scale(1,-1)">普通基础及连接节点图</text>
+			<text x="2023.937007874016" y="128.9763779527559" style="font-family: FenceCN; font-size: 6.5px;fill: rgb(42%,46%,50%); stroke:none;" transform="translate(0,257) scale(1,-1)">图号</text>
+			<text x="2077.7952755905512" y="128.9763779527559" style="font-family: FenceCN; font-size: 9.6px;fill: rgb(8%,34%,65%); stroke:none;" transform="translate(0,257) scale(1,-1)">J-02</text>
+			<text x="2157.165354330709" y="128.9763779527559" style="font-family: FenceCN; font-size: 6.5px;fill: rgb(42%,46%,50%); stroke:none;" transform="translate(0,257) scale(1,-1)">版本</text>
+			<text x="2208.188976377953" y="128.9763779527559" style="font-family: FenceCN; font-size: 7.0px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,257) scale(1,-1)">V0.7-D1</text>
+			<text x="1666.7716535433074" y="89.29133858267717" style="font-family: FenceCN; font-size: 6.5px;fill: rgb(42%,46%,50%); stroke:none;" transform="translate(0,178) scale(1,-1)">阶段</text>
+			<text x="1712.1259842519687" y="89.29133858267717" style="font-family: FenceCN; font-size: 7.0px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,178) scale(1,-1)">报审深化</text>
+			<text x="1842.5196850393702" y="89.29133858267717" style="font-family: FenceCN; font-size: 6.5px;fill: rgb(42%,46%,50%); stroke:none;" transform="translate(0,178) scale(1,-1)">日期</text>
+			<text x="1887.8740157480318" y="89.29133858267717" style="font-family: FenceCN; font-size: 7.0px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,178) scale(1,-1)">2026-07-15</text>
+			<text x="2023.937007874016" y="89.29133858267717" style="font-family: FenceCN; font-size: 6.5px;fill: rgb(42%,46%,50%); stroke:none;" transform="translate(0,178) scale(1,-1)">比例</text>
+			<text x="2077.7952755905512" y="89.29133858267717" style="font-family: FenceCN; font-size: 7.0px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,178) scale(1,-1)">见图</text>
+			<text x="2157.165354330709" y="89.29133858267717" style="font-family: FenceCN; font-size: 6.5px;fill: rgb(42%,46%,50%); stroke:none;" transform="translate(0,178) scale(1,-1)">单位</text>
+			<text x="2208.188976377953" y="89.29133858267717" style="font-family: FenceCN; font-size: 7.0px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,178) scale(1,-1)">mm</text>
+			<text x="1666.7716535433074" y="49.60629921259843" style="font-family: FenceCN; font-size: 6.5px;fill: rgb(42%,46%,50%); stroke:none;" transform="translate(0,99) scale(1,-1)">状态</text>
+			<text x="1712.1259842519687" y="49.60629921259843" style="font-family: FenceCN; font-size: 7.8px;fill: rgb(70%,14%,11%); stroke:none;" transform="translate(0,99) scale(1,-1)">报审深化图 - 非施工版</text>
+			<text x="2023.937007874016" y="49.60629921259843" style="font-family: FenceCN; font-size: 6.5px;fill: rgb(42%,46%,50%); stroke:none;" transform="translate(0,99) scale(1,-1)">复核</text>
+			<text x="2077.7952755905512" y="49.60629921259843" style="font-family: FenceCN; font-size: 6.4px;fill: rgb(70%,14%,11%); stroke:none;" transform="translate(0,99) scale(1,-1)">须由具备资格人员完成</text>
+			<text x="56.69291338582678" y="87.87401574803151" style="font-family: FenceCN; font-size: 8.6px;fill: rgb(70%,14%,11%); stroke:none;" transform="translate(0,175) scale(1,-1)">重要：本套图采用暂定风压、冻深、土和地下水条件；未完成现场试坑、材料样品确认及结构安全复核前不得施工。</text>
+			<text x="56.69291338582678" y="48.18897637795276" style="font-family: FenceCN; font-size: 7.5px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,96) scale(1,-1)">尺寸以标注数值为准，不得按图量取。</text>
+			<rect x="62.36220472440945" y="1533.5433070866143" width="935.4330708661419" height="19.842519685039406" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.45; fill: rgb(91%,94%,98%); fill-rule: evenodd;"/>
+			<text x="70.86614173228347" y="1538.3622047244098" style="font-family: FenceCN; font-size: 9.6px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,3076) scale(1,-1)">1  FD-01普通直线段深孔基础  S=1:10</text>
+			<rect x="184.25196850393704" y="325.984251968504" width="368.503937007874" height="623.6220472440946" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 0; fill: rgb(90%,86%,78%); fill-rule: evenodd; stroke-opacity: 0;"/>
+			<path d="M 184.251969,949.606299 L 552.755906,949.606299 Z" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.8;"/>
+			<path d="M 184.251969,949.606299 L 198.425197,941.102362 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 206.929134,949.606299 L 221.102362,941.102362 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 229.606299,949.606299 L 243.779528,941.102362 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 252.283465,949.606299 L 266.456693,941.102362 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 274.96063,949.606299 L 289.133858,941.102362 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 297.637795,949.606299 L 311.811024,941.102362 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 320.314961,949.606299 L 334.488189,941.102362 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 342.992126,949.606299 L 357.165354,941.102362 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 365.669291,949.606299 L 379.84252,941.102362 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 388.346457,949.606299 L 402.519685,941.102362 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 411.023622,949.606299 L 425.19685,941.102362 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 433.700787,949.606299 L 447.874016,941.102362 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 456.377953,949.606299 L 470.551181,941.102362 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 479.055118,949.606299 L 493.228346,941.102362 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 501.732283,949.606299 L 515.905512,941.102362 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 524.409449,949.606299 L 538.582677,941.102362 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 547.086614,949.606299 L 561.259843,941.102362 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<rect x="325.984251968504" y="439.3700787401575" width="85.03937007874015" height="538.5826771653544" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.5; fill: rgb(84%,86%,87%); fill-rule: evenodd;"/>
+			<path d="M 325.984252,977.952756 L 325.984252,977.952756 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.2;"/>
+			<path d="M 325.984252,963.779528 L 340.15748,977.952756 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.2;"/>
+			<path d="M 325.984252,949.606299 L 354.330709,977.952756 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.2;"/>
+			<path d="M 325.984252,935.433071 L 368.503937,977.952756 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.2;"/>
+			<path d="M 325.984252,921.259843 L 382.677165,977.952756 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.2;"/>
+			<path d="M 325.984252,907.086614 L 396.850394,977.952756 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.2;"/>
+			<path d="M 325.984252,892.913386 L 411.023622,977.952756 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.2;"/>
+			<path d="M 325.984252,878.740157 L 411.023622,963.779528 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.2;"/>
+			<path d="M 325.984252,864.566929 L 411.023622,949.606299 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.2;"/>
+			<path d="M 325.984252,850.393701 L 411.023622,935.433071 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.2;"/>
+			<path d="M 325.984252,836.220472 L 411.023622,921.259843 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.2;"/>
+			<path d="M 325.984252,822.047244 L 411.023622,907.086614 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.2;"/>
+			<path d="M 325.984252,807.874016 L 411.023622,892.913386 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.2;"/>
+			<path d="M 325.984252,793.700787 L 411.023622,878.740157 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.2;"/>
+			<path d="M 325.984252,779.527559 L 411.023622,864.566929 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.2;"/>
+			<path d="M 325.984252,765.354331 L 411.023622,850.393701 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.2;"/>
+			<path d="M 325.984252,751.181102 L 411.023622,836.220472 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.2;"/>
+			<path d="M 325.984252,737.007874 L 411.023622,822.047244 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.2;"/>
+			<path d="M 325.984252,722.834646 L 411.023622,807.874016 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.2;"/>
+			<path d="M 325.984252,708.661417 L 411.023622,793.700787 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.2;"/>
+			<path d="M 325.984252,694.488189 L 411.023622,779.527559 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.2;"/>
+			<path d="M 325.984252,680.314961 L 411.023622,765.354331 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.2;"/>
+			<path d="M 325.984252,666.141732 L 411.023622,751.181102 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.2;"/>
+			<path d="M 325.984252,651.968504 L 411.023622,737.007874 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.2;"/>
+			<path d="M 325.984252,637.795276 L 411.023622,722.834646 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.2;"/>
+			<path d="M 325.984252,623.622047 L 411.023622,708.661417 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.2;"/>
+			<path d="M 325.984252,609.448819 L 411.023622,694.488189 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.2;"/>
+			<path d="M 325.984252,595.275591 L 411.023622,680.314961 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.2;"/>
+			<path d="M 325.984252,581.102362 L 411.023622,666.141732 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.2;"/>
+			<path d="M 325.984252,566.929134 L 411.023622,651.968504 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.2;"/>
+			<path d="M 325.984252,552.755906 L 411.023622,637.795276 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.2;"/>
+			<path d="M 325.984252,538.582677 L 411.023622,623.622047 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.2;"/>
+			<path d="M 325.984252,524.409449 L 411.023622,609.448819 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.2;"/>
+			<path d="M 325.984252,510.23622 L 411.023622,595.275591 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.2;"/>
+			<path d="M 325.984252,496.062992 L 411.023622,581.102362 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.2;"/>
+			<path d="M 325.984252,481.889764 L 411.023622,566.929134 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.2;"/>
+			<path d="M 325.984252,467.716535 L 411.023622,552.755906 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.2;"/>
+			<path d="M 325.984252,453.543307 L 411.023622,538.582677 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.2;"/>
+			<path d="M 325.984252,439.370079 L 411.023622,524.409449 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.2;"/>
+			<path d="M 340.15748,439.370079 L 411.023622,510.23622 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.2;"/>
+			<path d="M 354.330709,439.370079 L 411.023622,496.062992 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.2;"/>
+			<path d="M 368.503937,439.370079 L 411.023622,481.889764 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.2;"/>
+			<path d="M 382.677165,439.370079 L 411.023622,467.716535 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.2;"/>
+			<path d="M 396.850394,439.370079 L 411.023622,453.543307 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.2;"/>
+			<path d="M 411.023622,439.370079 L 411.023622,439.370079 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.2;"/>
+			<rect x="311.8110236220473" y="382.6771653543307" width="113.38582677165357" height="56.692913385826785" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.5; fill: rgb(78%,72%,61%); fill-rule: evenodd;"/>
+			<path d="M 311.811024,439.370079 L 311.811024,439.370079 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.2;"/>
+			<path d="M 311.811024,428.031496 L 323.149606,439.370079 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.2;"/>
+			<path d="M 311.811024,416.692913 L 334.488189,439.370079 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.2;"/>
+			<path d="M 311.811024,405.354331 L 345.826772,439.370079 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.2;"/>
+			<path d="M 311.811024,394.015748 L 357.165354,439.370079 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.2;"/>
+			<path d="M 311.811024,382.677165 L 368.503937,439.370079 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.2;"/>
+			<path d="M 323.149606,382.677165 L 379.84252,439.370079 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.2;"/>
+			<path d="M 334.488189,382.677165 L 391.181102,439.370079 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.2;"/>
+			<path d="M 345.826772,382.677165 L 402.519685,439.370079 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.2;"/>
+			<path d="M 357.165354,382.677165 L 413.858268,439.370079 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.2;"/>
+			<path d="M 368.503937,382.677165 L 425.19685,439.370079 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.2;"/>
+			<path d="M 379.84252,382.677165 L 425.19685,428.031496 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.2;"/>
+			<path d="M 391.181102,382.677165 L 425.19685,416.692913 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.2;"/>
+			<path d="M 402.519685,382.677165 L 425.19685,405.354331 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.2;"/>
+			<path d="M 413.858268,382.677165 L 425.19685,394.015748 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.2;"/>
+			<path d="M 425.19685,382.677165 L 425.19685,382.677165 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.2;"/>
+			<rect x="357.1653543307087" y="609.4488188976378" width="22.677165354330725" height="623.6220472440947" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(94%,94%,95%); fill-rule: evenodd;"/>
+			<path d="M 320.314961,609.448819 L 320.314961,977.952756 Z" style="stroke: rgb(8%,34%,65%); stroke-linecap: butt; stroke-width: 0.7; stroke-dasharray: 3, 2;"/>
+			<path d="M 416.692913,609.448819 L 416.692913,977.952756 Z" style="stroke: rgb(8%,34%,65%); stroke-linecap: butt; stroke-width: 0.7; stroke-dasharray: 3, 2;"/>
+			<path d="M 334.488189,822.047244 L 402.519685,822.047244 Z" style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<text x="416.69291338582684" y="819.2125984251969" style="font-family: FenceCN; font-size: 6.5px;fill: rgb(70%,14%,11%); stroke:none;" transform="translate(0,1638) scale(1,-1)">φ12×240抗转横销</text>
+			<path d="M 334.488189,680.314961 L 402.519685,680.314961 Z" style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<text x="416.69291338582684" y="677.48031496063" style="font-family: FenceCN; font-size: 6.5px;fill: rgb(70%,14%,11%); stroke:none;" transform="translate(0,1354) scale(1,-1)">φ12×240抗转横销</text>
+			<polyline points="357.1654 1332.283, 379.8425 1318.11, 357.1654 1303.937, 379.8425 1289.764" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.7; fill: None; fill-rule: evenodd;"/>
+			<path d="M 325.984252,439.370079 L 325.984252,396.850394 Z" style="stroke: rgb(8%,34%,65%); stroke-linecap: butt; stroke-width: 0.3;"/>
+			<path d="M 411.023622,439.370079 L 411.023622,396.850394 Z" style="stroke: rgb(8%,34%,65%); stroke-linecap: butt; stroke-width: 0.3;"/>
+			<path d="M 325.984252,396.850394 L 411.023622,396.850394 Z" style="stroke: rgb(8%,34%,65%); stroke-linecap: butt; stroke-width: 0.35;"/>
+			<polygon points="325.9843 396.8504, 319.748 400.9039, 319.748 392.7969" style="stroke: rgb(8%,34%,65%); stroke-linecap: butt; stroke-width: 0.25; fill: rgb(8%,34%,65%); fill-rule: evenodd;"/>
+			<polygon points="411.0236 396.8504, 417.2598 400.9039, 417.2598 392.7969" style="stroke: rgb(8%,34%,65%); stroke-linecap: butt; stroke-width: 0.25; fill: rgb(8%,34%,65%); fill-rule: evenodd;"/>
+			<text x="359.5039370078741" y="403.0866141732284" style="font-family: FenceCN; font-size: 7.2px;fill: rgb(8%,34%,65%); stroke:none;" transform="translate(0,806) scale(1,-1)">D=300</text>
+			<path d="M 411.023622,439.370079 L 504.566929,439.370079 Z" style="stroke: rgb(8%,34%,65%); stroke-linecap: butt; stroke-width: 0.3;"/>
+			<path d="M 411.023622,977.952756 L 504.566929,977.952756 Z" style="stroke: rgb(8%,34%,65%); stroke-linecap: butt; stroke-width: 0.3;"/>
+			<path d="M 504.566929,439.370079 L 504.566929,977.952756 Z" style="stroke: rgb(8%,34%,65%); stroke-linecap: butt; stroke-width: 0.35;"/>
+			<polygon points="504.5669 439.3701, 500.5134 433.1339, 508.6205 433.1339" style="stroke: rgb(8%,34%,65%); stroke-linecap: butt; stroke-width: 0.25; fill: rgb(8%,34%,65%); fill-rule: evenodd;"/>
+			<polygon points="504.5669 977.9528, 500.5134 984.189, 508.6205 984.189" style="stroke: rgb(8%,34%,65%); stroke-linecap: butt; stroke-width: 0.25; fill: rgb(8%,34%,65%); fill-rule: evenodd;"/>
+			<text x="486.2976377952756" y="708.6614173228347" style="font-family: FenceCN; font-size: 7.2px;fill: rgb(8%,34%,65%); stroke:none;" transform="translate(0,1417) scale(1,-1)">Hf=1900</text>
+			<path d="M 357.165354,609.448819 L 232.440945,609.448819 Z" style="stroke: rgb(8%,34%,65%); stroke-linecap: butt; stroke-width: 0.3;"/>
+			<path d="M 357.165354,949.606299 L 232.440945,949.606299 Z" style="stroke: rgb(8%,34%,65%); stroke-linecap: butt; stroke-width: 0.3;"/>
+			<path d="M 232.440945,609.448819 L 232.440945,949.606299 Z" style="stroke: rgb(8%,34%,65%); stroke-linecap: butt; stroke-width: 0.35;"/>
+			<polygon points="232.4409 609.4488, 228.3874 603.2126, 236.4945 603.2126" style="stroke: rgb(8%,34%,65%); stroke-linecap: butt; stroke-width: 0.25; fill: rgb(8%,34%,65%); fill-rule: evenodd;"/>
+			<polygon points="232.4409 949.6063, 228.3874 955.8425, 236.4945 955.8425" style="stroke: rgb(8%,34%,65%); stroke-linecap: butt; stroke-width: 0.25; fill: rgb(8%,34%,65%); fill-rule: evenodd;"/>
+			<text x="214.17165354330712" y="779.5275590551182" style="font-family: FenceCN; font-size: 7.2px;fill: rgb(8%,34%,65%); stroke:none;" transform="translate(0,1559) scale(1,-1)">ha=1200</text>
+			<path d="M 411.023622,439.370079 L 558.425197,439.370079 Z" style="stroke: rgb(8%,34%,65%); stroke-linecap: butt; stroke-width: 0.3;"/>
+			<path d="M 411.023622,949.606299 L 558.425197,949.606299 Z" style="stroke: rgb(8%,34%,65%); stroke-linecap: butt; stroke-width: 0.3;"/>
+			<path d="M 558.425197,439.370079 L 558.425197,949.606299 Z" style="stroke: rgb(8%,34%,65%); stroke-linecap: butt; stroke-width: 0.35;"/>
+			<polygon points="558.4252 439.3701, 554.3717 433.1339, 562.4787 433.1339" style="stroke: rgb(8%,34%,65%); stroke-linecap: butt; stroke-width: 0.25; fill: rgb(8%,34%,65%); fill-rule: evenodd;"/>
+			<polygon points="558.4252 949.6063, 554.3717 955.8425, 562.4787 955.8425" style="stroke: rgb(8%,34%,65%); stroke-linecap: butt; stroke-width: 0.25; fill: rgb(8%,34%,65%); fill-rule: evenodd;"/>
+			<text x="536.555905511811" y="694.4881889763781" style="font-family: FenceCN; font-size: 7.2px;fill: rgb(8%,34%,65%); stroke:none;" transform="translate(0,1388) scale(1,-1)">Zb=-1.800</text>
+			<path d="M 411.023622,382.677165 L 612.283465,382.677165 Z" style="stroke: rgb(8%,34%,65%); stroke-linecap: butt; stroke-width: 0.3;"/>
+			<path d="M 411.023622,439.370079 L 612.283465,439.370079 Z" style="stroke: rgb(8%,34%,65%); stroke-linecap: butt; stroke-width: 0.3;"/>
+			<path d="M 612.283465,382.677165 L 612.283465,439.370079 Z" style="stroke: rgb(8%,34%,65%); stroke-linecap: butt; stroke-width: 0.35;"/>
+			<polygon points="612.2835 382.6772, 608.2299 376.4409, 616.337 376.4409" style="stroke: rgb(8%,34%,65%); stroke-linecap: butt; stroke-width: 0.25; fill: rgb(8%,34%,65%); fill-rule: evenodd;"/>
+			<polygon points="612.2835 439.3701, 608.2299 445.6063, 616.337 445.6063" style="stroke: rgb(8%,34%,65%); stroke-linecap: butt; stroke-width: 0.25; fill: rgb(8%,34%,65%); fill-rule: evenodd;"/>
+			<text x="586.8141732283466" y="411.02362204724415" style="font-family: FenceCN; font-size: 7.2px;fill: rgb(8%,34%,65%); stroke:none;" transform="translate(0,822) scale(1,-1)">碎石垫层200</text>
+			<text x="425.19685039370086" y="989.2913385826772" style="font-family: FenceCN; font-size: 6.7px;fill: rgb(8%,34%,65%); stroke:none;" transform="translate(0,1978) scale(1,-1)">基础顶+0.100；2%外排水坡</text>
+			<text x="198.42519685039372" y="972.2834645669292" style="font-family: FenceCN; font-size: 6.8px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,1944) scale(1,-1)">完成地面±0.000</text>
+			<text x="198.42519685039372" y="651.968503937008" style="font-family: FenceCN; font-size: 6.5px;fill: rgb(8%,34%,65%); stroke:none;" transform="translate(0,1303) scale(1,-1)">上部1.20m光滑隔离套膜</text>
+			<text x="323.0039370078741" y="354.33070866141736" style="font-family: FenceCN; font-size: 6.5px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,708) scale(1,-1)">压实系数≥0.95；垫层底-2.000</text>
+			<text x="323.65393700787405" y="1388.9763779527561" style="font-family: FenceCN; font-size: 7.8px;fill: rgb(11%,43%,31%); stroke:none;" transform="translate(0,2777) scale(1,-1)">P1地上总高3000；Lp=4200</text>
+			<rect x="694.4881889763781" y="1048.8188976377953" width="289.1338582677165" height="453.5433070866143" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.5; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="694.4881889763781" y="1474.0157480314963" width="289.1338582677165" height="28.346456692913307" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.4; fill: rgb(91%,94%,98%); fill-rule: evenodd;"/>
+			<text x="702.9921259842521" y="1481.9527559055118" style="font-family: FenceCN; font-size: 8.0px;fill: rgb(8%,34%,65%); stroke:none;" transform="translate(0,2963) scale(1,-1)">FD-01-P  基础平面</text>
+			<circle cx="839.0551181102363" cy="1264.2519685039372" r="85.03937007874016" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(84%,86%,87%); fill-rule: evenodd;"/>
+			<rect x="827.7165354330709" y="1252.9133858267717" width="22.67716535433067" height="22.677165354330782" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.6; fill: rgb(94%,94%,95%); fill-rule: evenodd;"/>
+			<path d="M 782.362205,1264.251969 L 895.748031,1264.251969 Z" style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 1.2;"/>
+			<path d="M 839.055118,1207.559055 L 839.055118,1320.944882 Z" style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 1.2;"/>
+			<path d="M 754.015748,1179.212598 L 754.015748,1150.866142 Z" style="stroke: rgb(8%,34%,65%); stroke-linecap: butt; stroke-width: 0.3;"/>
+			<path d="M 924.094488,1179.212598 L 924.094488,1150.866142 Z" style="stroke: rgb(8%,34%,65%); stroke-linecap: butt; stroke-width: 0.3;"/>
+			<path d="M 754.015748,1150.866142 L 924.094488,1150.866142 Z" style="stroke: rgb(8%,34%,65%); stroke-linecap: butt; stroke-width: 0.35;"/>
+			<polygon points="754.0157 1150.866, 747.7795 1154.92, 747.7795 1146.813" style="stroke: rgb(8%,34%,65%); stroke-linecap: butt; stroke-width: 0.25; fill: rgb(8%,34%,65%); fill-rule: evenodd;"/>
+			<polygon points="924.0945 1150.866, 930.3307 1154.92, 930.3307 1146.813" style="stroke: rgb(8%,34%,65%); stroke-linecap: butt; stroke-width: 0.25; fill: rgb(8%,34%,65%); fill-rule: evenodd;"/>
+			<text x="830.0551181102363" y="1157.1023622047244" style="font-family: FenceCN; font-size: 7.2px;fill: rgb(8%,34%,65%); stroke:none;" transform="translate(0,2314) scale(1,-1)">D=300</text>
+			<text x="821.5551181102363" y="1366.2992125984254" style="font-family: FenceCN; font-size: 7px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,2732) scale(1,-1)">P1居中定位</text>
+			<text x="714.3307086614174" y="1128.188976377953" style="font-family: FenceCN; font-size: 6.5px;fill: rgb(70%,14%,11%); stroke:none;" transform="translate(0,2256) scale(1,-1)">钻孔垂直；孔底清理；浇筑前尺量并拍照。</text>
+			<rect x="62.36220472440945" y="419.52755905511816" width="935.4330708661419" height="19.84251968503935" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.45; fill: rgb(91%,94%,98%); fill-rule: evenodd;"/>
+			<text x="70.86614173228347" y="424.3464566929134" style="font-family: FenceCN; font-size: 9.6px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,848) scale(1,-1)">2  基础参数与隐蔽验收</text>
+			<rect x="62.36220472440945" y="385.9167604049494" width="935.4330708661419" height="33.610798650168704" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 0; fill: rgb(91%,94%,98%); fill-rule: evenodd; stroke-opacity: 0;"/>
+			<text x="66.61417322834646" y="399.71148256467944" style="font-family: FenceCN; font-size: 7.3999999999999995px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,799) scale(1,-1)">参数</text>
+			<text x="194.1732283464567" y="399.71148256467944" style="font-family: FenceCN; font-size: 7.3999999999999995px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,799) scale(1,-1)">报审取值</text>
+			<text x="358.58267716535437" y="399.71148256467944" style="font-family: FenceCN; font-size: 7.3999999999999995px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,799) scale(1,-1)">不得混用的含义</text>
+			<rect x="62.36220472440945" y="352.30596175478064" width="935.4330708661419" height="33.61079865016876" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 0; fill: rgb(100%,100%,100%); fill-rule: evenodd; stroke-opacity: 0;"/>
+			<text x="66.61417322834646" y="366.1006839145107" style="font-family: FenceCN; font-size: 6.5px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,732) scale(1,-1)">ha</text>
+			<text x="194.1732283464567" y="366.1006839145107" style="font-family: FenceCN; font-size: 6.5px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,732) scale(1,-1)">1200</text>
+			<text x="358.58267716535437" y="366.1006839145107" style="font-family: FenceCN; font-size: 6.5px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,732) scale(1,-1)">立柱有效埋入混凝土长度</text>
+			<rect x="62.36220472440945" y="318.69516310461194" width="935.4330708661419" height="33.61079865016876" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 0; fill: rgb(94%,94%,95%); fill-rule: evenodd; stroke-opacity: 0;"/>
+			<text x="66.61417322834646" y="332.489885264342" style="font-family: FenceCN; font-size: 6.5px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,664) scale(1,-1)">Lp</text>
+			<text x="194.1732283464567" y="332.489885264342" style="font-family: FenceCN; font-size: 6.5px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,664) scale(1,-1)">4200</text>
+			<text x="358.58267716535437" y="332.489885264342" style="font-family: FenceCN; font-size: 6.5px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,664) scale(1,-1)">P1单根实际下料总长</text>
+			<rect x="62.36220472440945" y="285.0843644544432" width="935.4330708661419" height="33.610798650168704" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 0; fill: rgb(100%,100%,100%); fill-rule: evenodd; stroke-opacity: 0;"/>
+			<text x="66.61417322834646" y="298.8790866141732" style="font-family: FenceCN; font-size: 6.5px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,597) scale(1,-1)">Hf</text>
+			<text x="194.1732283464567" y="298.8790866141732" style="font-family: FenceCN; font-size: 6.5px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,597) scale(1,-1)">1900</text>
+			<text x="358.58267716535437" y="298.8790866141732" style="font-family: FenceCN; font-size: 6.5px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,597) scale(1,-1)">混凝土基础顶至底总高</text>
+			<rect x="62.36220472440945" y="251.47356580427444" width="935.4330708661419" height="33.61079865016873" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 0; fill: rgb(94%,94%,95%); fill-rule: evenodd; stroke-opacity: 0;"/>
+			<text x="66.61417322834646" y="265.26828796400446" style="font-family: FenceCN; font-size: 6.5px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,530) scale(1,-1)">Zb</text>
+			<text x="194.1732283464567" y="265.26828796400446" style="font-family: FenceCN; font-size: 6.5px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,530) scale(1,-1)">-1.800</text>
+			<text x="358.58267716535437" y="265.26828796400446" style="font-family: FenceCN; font-size: 6.5px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,530) scale(1,-1)">混凝土基础底标高</text>
+			<rect x="62.36220472440945" y="217.86276715410568" width="935.4330708661419" height="33.61079865016873" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 0; fill: rgb(100%,100%,100%); fill-rule: evenodd; stroke-opacity: 0;"/>
+			<text x="66.61417322834646" y="231.65748931383573" style="font-family: FenceCN; font-size: 6.5px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,463) scale(1,-1)">垫层底</text>
+			<text x="194.1732283464567" y="231.65748931383573" style="font-family: FenceCN; font-size: 6.5px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,463) scale(1,-1)">-2.000</text>
+			<text x="358.58267716535437" y="231.65748931383573" style="font-family: FenceCN; font-size: 6.5px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,463) scale(1,-1)">200厚级配碎石；压实系数≥0.95</text>
+			<rect x="62.36220472440945" y="184.25196850393695" width="935.4330708661419" height="33.61079865016873" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 0; fill: rgb(94%,94%,95%); fill-rule: evenodd; stroke-opacity: 0;"/>
+			<text x="66.61417322834646" y="198.046690663667" style="font-family: FenceCN; font-size: 6.5px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,396) scale(1,-1)">混凝土</text>
+			<text x="194.1732283464567" y="198.046690663667" style="font-family: FenceCN; font-size: 6.5px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,396) scale(1,-1)">C30</text>
+			<text x="358.58267716535437" y="198.046690663667" style="font-family: FenceCN; font-size: 6.5px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,396) scale(1,-1)">40m³仅为合同计划量，不替代安全尺寸</text>
+			<rect x="62.36220472440945" y="184.25196850393704" width="935.4330708661419" height="235.27559055118112" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.5; fill: none; fill-rule: evenodd;"/>
+			<path d="M 189.92126,184.251969 L 189.92126,419.527559 Z" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 354.330709,184.251969 L 354.330709,419.527559 Z" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 62.362205,385.91676 L 997.795276,385.91676 Z" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 62.362205,352.305962 L 997.795276,352.305962 Z" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 62.362205,318.695163 L 997.795276,318.695163 Z" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 62.362205,285.084364 L 997.795276,285.084364 Z" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 62.362205,251.473566 L 997.795276,251.473566 Z" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 62.362205,217.862767 L 997.795276,217.862767 Z" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<rect x="1034.6456692913387" y="1077.1653543307089" width="402.5196850393702" height="411.0236220472441" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.5; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="1034.6456692913387" y="1459.8425196850396" width="402.5196850393702" height="28.346456692913307" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.4; fill: rgb(91%,94%,98%); fill-rule: evenodd;"/>
+			<text x="1043.1496062992128" y="1467.7795275590552" style="font-family: FenceCN; font-size: 8.0px;fill: rgb(8%,34%,65%); stroke:none;" transform="translate(0,2935) scale(1,-1)">CN-01  面板与主立柱</text>
+			<rect x="1468.3464566929135" y="1077.1653543307089" width="402.5196850393702" height="411.0236220472441" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.5; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="1468.3464566929135" y="1459.8425196850396" width="402.5196850393702" height="28.346456692913307" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.4; fill: rgb(91%,94%,98%); fill-rule: evenodd;"/>
+			<text x="1476.8503937007877" y="1467.7795275590552" style="font-family: FenceCN; font-size: 8.0px;fill: rgb(8%,34%,65%); stroke:none;" transform="translate(0,2935) scale(1,-1)">CN-02  底梁与边框</text>
+			<rect x="1902.0472440944884" y="1077.1653543307089" width="402.5196850393702" height="411.0236220472441" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.5; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="1902.0472440944884" y="1459.8425196850396" width="402.5196850393702" height="28.346456692913307" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.4; fill: rgb(91%,94%,98%); fill-rule: evenodd;"/>
+			<text x="1910.5511811023623" y="1467.7795275590552" style="font-family: FenceCN; font-size: 8.0px;fill: rgb(8%,34%,65%); stroke:none;" transform="translate(0,2935) scale(1,-1)">CN-03/04  中横梁及拼接</text>
+			<rect x="1034.6456692913387" y="637.7952755905512" width="402.5196850393702" height="411.0236220472441" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.5; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="1034.6456692913387" y="1020.472440944882" width="402.5196850393702" height="28.346456692913307" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.4; fill: rgb(91%,94%,98%); fill-rule: evenodd;"/>
+			<text x="1043.1496062992128" y="1028.4094488188978" style="font-family: FenceCN; font-size: 8.0px;fill: rgb(8%,34%,65%); stroke:none;" transform="translate(0,2056) scale(1,-1)">CN-05  顶部防爬连接</text>
+			<rect x="1468.3464566929135" y="637.7952755905512" width="402.5196850393702" height="411.0236220472441" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.5; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="1468.3464566929135" y="1020.472440944882" width="402.5196850393702" height="28.346456692913307" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.4; fill: rgb(91%,94%,98%); fill-rule: evenodd;"/>
+			<text x="1476.8503937007877" y="1028.4094488188978" style="font-family: FenceCN; font-size: 8.0px;fill: rgb(8%,34%,65%); stroke:none;" transform="translate(0,2056) scale(1,-1)">CN-06  方管封口防水</text>
+			<rect x="1902.0472440944884" y="637.7952755905512" width="402.5196850393702" height="411.0236220472441" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.5; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="1902.0472440944884" y="1020.472440944882" width="402.5196850393702" height="28.346456692913307" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.4; fill: rgb(91%,94%,98%); fill-rule: evenodd;"/>
+			<text x="1910.5511811023623" y="1028.4094488188978" style="font-family: FenceCN; font-size: 8.0px;fill: rgb(8%,34%,65%); stroke:none;" transform="translate(0,2056) scale(1,-1)">CN-07  防腐浸塑修补</text>
+			<rect x="1034.6456692913387" y="198.42519685039372" width="402.5196850393702" height="411.0236220472442" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.5; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="1034.6456692913387" y="581.1023622047245" width="402.5196850393702" height="28.34645669291342" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.4; fill: rgb(91%,94%,98%); fill-rule: evenodd;"/>
+			<text x="1043.1496062992128" y="589.0393700787403" style="font-family: FenceCN; font-size: 8.0px;fill: rgb(8%,34%,65%); stroke:none;" transform="translate(0,1178) scale(1,-1)">HC-01  隐蔽验收拍照</text>
+			<rect x="1468.3464566929135" y="198.42519685039372" width="402.5196850393702" height="411.0236220472442" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.5; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="1468.3464566929135" y="581.1023622047245" width="402.5196850393702" height="28.34645669291342" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.4; fill: rgb(91%,94%,98%); fill-rule: evenodd;"/>
+			<text x="1476.8503937007877" y="589.0393700787403" style="font-family: FenceCN; font-size: 8.0px;fill: rgb(8%,34%,65%); stroke:none;" transform="translate(0,1178) scale(1,-1)">HC-02  浇筑定位控制</text>
+			<rect x="1902.0472440944884" y="198.42519685039372" width="402.5196850393702" height="411.0236220472442" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.5; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="1902.0472440944884" y="581.1023622047245" width="402.5196850393702" height="28.34645669291342" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.4; fill: rgb(91%,94%,98%); fill-rule: evenodd;"/>
+			<text x="1910.5511811023623" y="589.0393700787403" style="font-family: FenceCN; font-size: 8.0px;fill: rgb(8%,34%,65%); stroke:none;" transform="translate(0,1178) scale(1,-1)">GN-01  通用施工说明</text>
+			<rect x="1102.6771653543308" y="1167.8740157480315" width="39.68503937007881" height="249.44881889763792" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(94%,94%,95%); fill-rule: evenodd;"/>
+			<rect x="1238.740157480315" y="1190.5511811023623" width="22.677165354330782" height="204.09448818897636" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(86%,93%,90%); fill-rule: evenodd;"/>
+			<rect x="1142.3622047244096" y="1213.228346456693" width="96.37795275590543" height="22.677165354330782" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.5; fill: rgb(91%,94%,98%); fill-rule: evenodd;"/>
+			<circle cx="1190.5511811023623" cy="1224.5669291338584" r="6.236220472440946" style="stroke: rgb(8%,34%,65%); stroke-linecap: butt; stroke-width: 0.4; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="1142.3622047244096" y="1286.929133858268" width="96.37795275590543" height="22.677165354330782" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.5; fill: rgb(91%,94%,98%); fill-rule: evenodd;"/>
+			<circle cx="1190.5511811023623" cy="1298.2677165354332" r="6.236220472440946" style="stroke: rgb(8%,34%,65%); stroke-linecap: butt; stroke-width: 0.4; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="1142.3622047244096" y="1360.6299212598426" width="96.37795275590543" height="22.677165354330782" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.5; fill: rgb(91%,94%,98%); fill-rule: evenodd;"/>
+			<circle cx="1190.5511811023623" cy="1371.968503937008" r="6.236220472440946" style="stroke: rgb(8%,34%,65%); stroke-linecap: butt; stroke-width: 0.4; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="1085.6692913385828" y="1139.5275590551182" style="font-family: FenceCN; font-size: 6.4px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,2279) scale(1,-1)">C1 50×80×6；M12 8.8级</text>
+			<text x="1085.6692913385828" y="1116.8503937007874" style="font-family: FenceCN; font-size: 6.2px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,2233) scale(1,-1)">每侧4组；双面角焊缝hf=6，L=50</text>
+			<rect x="1536.3779527559057" y="1184.8818897637796" width="42.51968503937019" height="226.77165354330714" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(94%,94%,95%); fill-rule: evenodd;"/>
+			<rect x="1578.8976377952758" y="1218.8976377952756" width="212.59842519685049" height="51.02362204724409" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(86%,93%,90%); fill-rule: evenodd;"/>
+			<polyline points="1578.898 1218.898, 1601.575 1241.575, 1578.898 1269.921" style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 1; fill: None; fill-rule: evenodd;"/>
+			<text x="1519.3700787401576" y="1148.0314960629923" style="font-family: FenceCN; font-size: 6.4px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,2296) scale(1,-1)">B1 40×80×2.5；80方向竖向</text>
+			<text x="1519.3700787401576" y="1122.5196850393702" style="font-family: FenceCN; font-size: 6.2px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,2245) scale(1,-1)">工厂连续角焊缝hf=4；焊后整体防腐</text>
+			<rect x="1981.4173228346458" y="1275.5905511811025" width="238.11023622047242" height="28.346456692913307" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(86%,93%,90%); fill-rule: evenodd;"/>
+			<rect x="1998.4251968503938" y="1309.6062992125985" width="204.09448818897658" height="90.7086614173229" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.4; fill: rgb(86%,93%,90%); fill-rule: evenodd;"/>
+			<path d="M 1998.425197,1394.645669 L 2004.094488,1400.314961 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 1998.425197,1371.968504 L 2026.771654,1400.314961 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 1998.425197,1349.291339 L 2049.448819,1400.314961 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 1998.425197,1326.614173 L 2072.125984,1400.314961 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 2004.094488,1309.606299 L 2094.80315,1400.314961 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 2026.771654,1309.606299 L 2117.480315,1400.314961 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 2049.448819,1309.606299 L 2140.15748,1400.314961 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 2072.125984,1309.606299 L 2162.834646,1400.314961 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 2094.80315,1309.606299 L 2185.511811,1400.314961 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 2117.480315,1309.606299 L 2202.519685,1394.645669 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 2140.15748,1309.606299 L 2202.519685,1371.968504 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 2162.834646,1309.606299 L 2202.519685,1349.291339 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 2185.511811,1309.606299 L 2202.519685,1326.614173 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 2015.433071,1309.606299 L 1998.425197,1326.614173 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 2038.110236,1309.606299 L 1998.425197,1349.291339 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 2060.787402,1309.606299 L 1998.425197,1371.968504 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 2083.464567,1309.606299 L 1998.425197,1394.645669 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 2106.141732,1309.606299 L 2015.433071,1400.314961 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 2128.818898,1309.606299 L 2038.110236,1400.314961 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 2151.496063,1309.606299 L 2060.787402,1400.314961 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 2174.173228,1309.606299 L 2083.464567,1400.314961 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 2196.850394,1309.606299 L 2106.141732,1400.314961 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 2202.519685,1326.614173 L 2128.818898,1400.314961 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 2202.519685,1349.291339 L 2151.496063,1400.314961 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 2202.519685,1371.968504 L 2174.173228,1400.314961 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 2202.519685,1394.645669 L 2196.850394,1400.314961 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<rect x="1998.4251968503938" y="1173.5433070866143" width="204.09448818897658" height="96.37795275590543" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.4; fill: rgb(86%,93%,90%); fill-rule: evenodd;"/>
+			<path d="M 1998.425197,1264.251969 L 2004.094488,1269.92126 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 1998.425197,1241.574803 L 2026.771654,1269.92126 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 1998.425197,1218.897638 L 2049.448819,1269.92126 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 1998.425197,1196.220472 L 2072.125984,1269.92126 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 1998.425197,1173.543307 L 2094.80315,1269.92126 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 2021.102362,1173.543307 L 2117.480315,1269.92126 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 2043.779528,1173.543307 L 2140.15748,1269.92126 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 2066.456693,1173.543307 L 2162.834646,1269.92126 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 2089.133858,1173.543307 L 2185.511811,1269.92126 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 2111.811024,1173.543307 L 2202.519685,1264.251969 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 2134.488189,1173.543307 L 2202.519685,1241.574803 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 2157.165354,1173.543307 L 2202.519685,1218.897638 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 2179.84252,1173.543307 L 2202.519685,1196.220472 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 2202.519685,1173.543307 L 2202.519685,1173.543307 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 2015.433071,1173.543307 L 1998.425197,1190.551181 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 2038.110236,1173.543307 L 1998.425197,1213.228346 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 2060.787402,1173.543307 L 1998.425197,1235.905512 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 2083.464567,1173.543307 L 1998.425197,1258.582677 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 2106.141732,1173.543307 L 2009.76378,1269.92126 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 2128.818898,1173.543307 L 2032.440945,1269.92126 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 2151.496063,1173.543307 L 2055.11811,1269.92126 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 2174.173228,1173.543307 L 2077.795276,1269.92126 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 2196.850394,1173.543307 L 2100.472441,1269.92126 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 2202.519685,1190.551181 L 2123.149606,1269.92126 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 2202.519685,1213.228346 L 2145.826772,1269.92126 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 2202.519685,1235.905512 L 2168.503937,1269.92126 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 2202.519685,1258.582677 L 2191.181102,1269.92126 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<text x="1953.0708661417325" y="1145.196850393701" style="font-family: FenceCN; font-size: 6.1px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,2290) scale(1,-1)">B2中心标高+2.000；兼作上下网拼接边界</text>
+			<text x="1953.0708661417325" y="1108.3464566929135" style="font-family: FenceCN; font-size: 6.2px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,2216) scale(1,-1)">固定点间距≤200；四角加强防松脱</text>
+			<rect x="1108.3464566929135" y="745.5118110236222" width="34.01574803149606" height="232.44094488188978" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(94%,94%,95%); fill-rule: evenodd;"/>
+			<path d="M 1125.354331 915.590551 C 1139.527559 966.614173 1204.724409 994.96063 1295.433071 1006.299213 " style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 2.0; fill: none; fill-rule: evenodd;"/>
+			<path d="M 1142.362205,915.590551 L 1329.448819,915.590551 Z" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 1.2;"/>
+			<circle cx="1170.708661417323" cy="926.9291338582678" r="4.251968503937008" style="stroke: rgb(8%,34%,65%); stroke-linecap: butt; stroke-width: 0.4; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="1227.4015748031497" cy="926.9291338582678" r="4.251968503937008" style="stroke: rgb(8%,34%,65%); stroke-linecap: butt; stroke-width: 0.4; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="1284.0944881889766" cy="926.9291338582678" r="4.251968503937008" style="stroke: rgb(8%,34%,65%); stroke-linecap: butt; stroke-width: 0.4; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="1085.6692913385828" y="717.1653543307087" style="font-family: FenceCN; font-size: 6.4px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,1434) scale(1,-1)">3厚连续压板；M12@300；端部封边</text>
+			<text x="1085.6692913385828" y="688.8188976377953" style="font-family: FenceCN; font-size: 6.2px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,1377) scale(1,-1)">外倾方向见J-01；不得形成锐利外露边</text>
+			<rect x="1610.0787401574805" y="737.0078740157481" width="79.3700787401574" height="240.9448818897638" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(94%,94%,95%); fill-rule: evenodd;"/>
+			<polygon points="1604.409 977.9528, 1649.764 1011.969, 1695.118 977.9528" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.9; fill: rgb(86%,93%,90%); fill-rule: evenodd;"/>
+			<circle cx="1649.7637795275593" cy="751.1811023622048" r="5.669291338582678" style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 0.4; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="1519.3700787401576" y="705.8267716535433" style="font-family: FenceCN; font-size: 6.4px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,1411) scale(1,-1)">CP1镀锌钢板t=2.0连续密封</text>
+			<text x="1519.3700787401576" y="677.48031496063" style="font-family: FenceCN; font-size: 6.2px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,1354) scale(1,-1)">无法避免的最低点设隐蔽排水孔并封边</text>
+			<rect x="1938.8976377952758" y="847.5590551181103" width="73.70078740157487" height="79.37007874015751" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.5; fill: rgb(94%,94%,95%); fill-rule: evenodd;"/>
+			<text x="1964.1480314960634" y="875.9055118110238" style="font-family: FenceCN; font-size: 5.8px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,1751) scale(1,-1)">表面清理</text>
+			<path d="M 2012.598425,887.244094 L 2026.771654,887.244094 Z" style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 0.7;"/>
+			<polygon points="2026.772 887.2441, 2022.236 890.1921, 2022.236 884.2961" style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 0.25; fill: rgb(70%,14%,11%); fill-rule: evenodd;"/>
+			<rect x="2026.7716535433074" y="847.5590551181103" width="73.70078740157487" height="79.37007874015751" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.5; fill: rgb(84%,86%,87%); fill-rule: evenodd;"/>
+			<text x="2052.0220472440947" y="875.9055118110238" style="font-family: FenceCN; font-size: 5.8px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,1751) scale(1,-1)">富锌修补</text>
+			<path d="M 2100.472441,887.244094 L 2114.645669,887.244094 Z" style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 0.7;"/>
+			<polygon points="2114.646 887.2441, 2110.11 890.1921, 2110.11 884.2961" style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 0.25; fill: rgb(70%,14%,11%); fill-rule: evenodd;"/>
+			<rect x="2114.645669291339" y="847.5590551181103" width="73.70078740157487" height="79.37007874015751" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.5; fill: rgb(86%,93%,90%); fill-rule: evenodd;"/>
+			<text x="2139.896062992126" y="875.9055118110238" style="font-family: FenceCN; font-size: 5.8px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,1751) scale(1,-1)">相容面层</text>
+			<path d="M 2188.346457,887.244094 L 2202.519685,887.244094 Z" style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 0.7;"/>
+			<polygon points="2202.52 887.2441, 2197.984 890.1921, 2197.984 884.2961" style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 0.25; fill: rgb(70%,14%,11%); fill-rule: evenodd;"/>
+			<rect x="2202.5196850393704" y="847.5590551181103" width="73.70078740157487" height="79.37007874015751" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.5; fill: rgb(91%,94%,98%); fill-rule: evenodd;"/>
+			<text x="2227.7700787401577" y="875.9055118110238" style="font-family: FenceCN; font-size: 5.8px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,1751) scale(1,-1)">颜色恢复</text>
+			<text x="1947.4015748031497" y="759.6850393700788" style="font-family: FenceCN; font-size: 6.2px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,1519) scale(1,-1)">现场切割、焊接导致镀锌/浸塑破损时必须执行</text>
+			<text x="1947.4015748031497" y="708.6614173228347" style="font-family: FenceCN; font-size: 6.2px;fill: rgb(70%,14%,11%); stroke:none;" transform="translate(0,1417) scale(1,-1)">禁止仅涂普通面漆；修补记录纳入验收资料</text>
+			<rect x="1085.6692913385828" y="311.8110236220473" width="136.06299212598424" height="198.42519685039372" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.5; fill: rgb(84%,86%,87%); fill-rule: evenodd;"/>
+			<path d="M 1105.511811,362.834646 L 1199.055118,362.834646 Z" style="stroke: rgb(8%,34%,65%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="1244.4094488188978" y="467.71653543307093" style="font-family: FenceCN; font-size: 7.1px;fill: rgb(8%,34%,65%); stroke:none;" transform="translate(0,935) scale(1,-1)">照片同框显示：</text>
+			<text x="1244.4094488188978" y="439.3700787401575" style="font-family: FenceCN; font-size: 6.1px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,878) scale(1,-1)">孔径/长宽、总深</text>
+			<text x="1244.4094488188978" y="411.02362204724415" style="font-family: FenceCN; font-size: 6.1px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,822) scale(1,-1)">底标高、ha、垫层</text>
+			<text x="1244.4094488188978" y="382.6771653543307" style="font-family: FenceCN; font-size: 6.1px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,765) scale(1,-1)">柱距、配筋/横销</text>
+			<text x="1085.6692913385828" y="260.7874015748032" style="font-family: FenceCN; font-size: 6.2px;fill: rgb(70%,14%,11%); stroke:none;" transform="translate(0,521) scale(1,-1)">浇筑前停止检查点；至少提前24h通知甲方。</text>
+			<path d="M 1666.771654,297.637795 L 1666.771654,524.409449 Z" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 1.2;"/>
+			<path d="M 1567.559055,411.023622 L 1765.984252,411.023622 Z" style="stroke: rgb(8%,34%,65%); stroke-linecap: butt; stroke-width: 0.4; stroke-dasharray: 4, 2;"/>
+			<polyline points="1553.386 396.8504, 1570.394 411.0236, 1553.386 425.1969" style="stroke: rgb(8%,34%,65%); stroke-linecap: butt; stroke-width: 0.8; fill: None; fill-rule: evenodd;"/>
+			<polyline points="1780.157 396.8504, 1763.15 411.0236, 1780.157 425.1969" style="stroke: rgb(8%,34%,65%); stroke-linecap: butt; stroke-width: 0.8; fill: None; fill-rule: evenodd;"/>
+			<text x="1644.3716535433073" y="544.2519685039371" style="font-family: FenceCN; font-size: 6.4px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,1088) scale(1,-1)">双向临时定位架</text>
+			<text x="1519.3700787401576" y="266.45669291338584" style="font-family: FenceCN; font-size: 6.2px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,532) scale(1,-1)">浇筑、振捣、初凝期间保持柱位及垂直；柱垂直度≤3‰。</text>
+			<text x="1936.0629921259845" y="527.244094488189" style="font-family: FenceCN; font-size: 6.3px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,1054) scale(1,-1)">1. 混凝土C30；达到经确认安装承载条件前不得安装网片。</text>
+			<text x="1936.0629921259845" y="515.3385826771654" style="font-family: FenceCN; font-size: 6.3px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,1030) scale(1,-1)">2. 孔底不得有浮土、冰雪或积水；低温施工执行专项措施。</text>
+			<text x="1936.0629921259845" y="503.43307086614186" style="font-family: FenceCN; font-size: 6.3px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,1006) scale(1,-1)">3. FD-01适用前提：砂砾土、fak≥150kPa、无地下水、透风率≥75%。</text>
+			<text x="1936.0629921259845" y="491.5275590551183" style="font-family: FenceCN; font-size: 6.3px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,983) scale(1,-1)">4. 任一前提不满足时停用FD-01并转J-03特殊基础。</text>
+		</g>
+	</g>
+</svg>

@@ -1,0 +1,12 @@
+# Agent and local working state
+.superpowers/
+.agents/
+
+# Generated temporary render and extraction files
+tmp/
+**/__pycache__/
+*.py[cod]
+
+# Historical unpacked/preview intermediates
+围栏工程/_v03_unpacked/
+围栏工程/_v03_preview/
