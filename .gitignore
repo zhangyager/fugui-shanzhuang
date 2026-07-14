@@ -1,6 +1,7 @@
 # Agent and local working state
 .superpowers/
 .agents/
+.worktrees/
 
 # Generated temporary render and extraction files
 tmp/
