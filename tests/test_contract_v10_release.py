@@ -4,6 +4,11 @@ from pathlib import Path
 from subprocess import run
 from tempfile import TemporaryDirectory
 
+from scripts.build_contract_v10_release import (
+    extract_contract_facts,
+    normalize_contract_text,
+)
+
 
 ROOT = Path(__file__).resolve().parents[1]
 V10 = ROOT / "围栏工程" / "围栏施工合同V1.0.md"
@@ -61,3 +66,41 @@ class ContractV10ReleaseTests(unittest.TestCase):
             changed.write_bytes(V10.read_bytes() + b"\n")
             with self.assertRaises(AssertionError):
                 self.assertEqual(sha256(changed), V10_SHA256)
+
+    def test_normalize_contract_text_only_applies_approved_edits(self) -> None:
+        actual = normalize_contract_text(read_utf8(V10))
+        self.assertIn("**V1.0正式版**", actual)
+        for residue in ("本合同V0.9正文", "V0.9附件2技术要求", "其与V0.9正文", "−43℃"):
+            self.assertNotIn(residue, actual)
+        for required in (
+            "本合同V1.0正文",
+            "V1.0附件2技术要求",
+            "其与V1.0正文",
+            "−45℃至+43℃",
+        ):
+            self.assertIn(required, actual)
+
+    def test_release_facts_match_approved_values(self) -> None:
+        self.assertEqual(
+            extract_contract_facts(normalize_contract_text(read_utf8(V10))),
+            {
+                "base_price": "294,523.16元",
+                "length": "888.00米",
+                "unit_price": "331.67元/米",
+                "advance": "30%保函路径/20%无保函路径",
+                "retention": "3%（2%满2年返还、1%满3年返还）",
+                "preconstruction": "90日历天",
+                "construction": "35日历天",
+                "temperature": "−45℃至+43℃",
+                "design_life": "25年",
+                "warranty": "整体2年；防腐、浸塑层3年",
+            },
+        )
+
+    def test_normalize_contract_text_requires_revision_title(self) -> None:
+        with self.assertRaisesRegex(ValueError, "revision title"):
+            normalize_contract_text("合同正文")
+
+    def test_extract_contract_facts_rejects_missing_anchors(self) -> None:
+        with self.assertRaisesRegex(ValueError, "base_price"):
+            extract_contract_facts("**V1.0正式版**")
