@@ -7,6 +7,10 @@ from subprocess import run
 from sys import executable
 from tempfile import TemporaryDirectory
 from unittest.mock import patch
+from zipfile import ZipFile
+
+from docx import Document
+from docx.oxml.ns import qn
 
 from scripts import build_contract_v10_release as release
 from scripts.build_contract_v10_release import (
@@ -26,6 +30,7 @@ SCRIPT = ROOT / "scripts" / "build_contract_v10_release.py"
 CONTRACT_TMP = ROOT / "tmp" / "contract-v10"
 DRAWING_PDF = ROOT / "output" / "pdf" / "J-01_围栏标准立面及材料构造图.pdf"
 DRAWING_PREVIEW = ROOT / "tmp" / "pdfs" / "fence-drawings-page-1.png"
+DOCX_OUT = ROOT / "围栏工程" / "围栏施工合同V1.0正式版.docx"
 
 V10_SHA256 = "90354BD45F60AA0758B3EA00F52C99EECD3F44B1F74B9778770FE70F93312CC7"
 OLD_CHECKLIST_SHA256 = "13FF7AFB27C673BBD294352DA666A81CE5574611A61208673B93726D429711CA"
@@ -88,6 +93,198 @@ class ContractV10ReleaseTests(unittest.TestCase):
 
     def test_v10_contract_bytes_are_exact(self) -> None:
         self.assertEqual(sha256(V10), V10_SHA256)
+
+    def test_docx_release_structure_and_facts(self) -> None:
+        doc = Document(DOCX_OUT)
+        text = "\n".join(paragraph.text for paragraph in doc.paragraphs)
+        section = doc.sections[0]
+        self.assertEqual(round(section.page_width.mm), 210)
+        self.assertEqual(round(section.page_height.mm), 297)
+        self.assertEqual(round(section.top_margin.mm), 25)
+        self.assertEqual(round(section.left_margin.mm), 26)
+        for term in (
+            "围栏施工合同",
+            "V1.0正式版",
+            "294,523.16元",
+            "90日历天",
+            "−45℃至+43℃",
+        ):
+            with self.subTest(term=term):
+                self.assertIn(term, text)
+        self.assertNotIn("本合同V0.9正文", text)
+        self.assertGreaterEqual(len(doc.tables), 10)
+
+    def test_parse_markdown_blocks_recognizes_required_block_kinds(self) -> None:
+        sample = """# 标题
+
+## 小节
+
+1. 编号项
+- 项目项
+
+正文含**加粗**、`代码`和[链接文字](https://example.com)。
+
+| 名称 | 数值 |
+|---|---|
+| 长度 | 888m |
+
+---
+"""
+        blocks = release.parse_markdown_blocks(sample)
+        self.assertEqual(
+            [block.kind for block in blocks],
+            [
+                "heading",
+                "heading",
+                "numbered_list",
+                "bullet_list",
+                "paragraph",
+                "table",
+                "horizontal_rule",
+            ],
+        )
+        self.assertEqual([blocks[0].level, blocks[1].level], [1, 2])
+        self.assertEqual(blocks[2].payload, "编号项")
+        self.assertEqual(blocks[3].payload, "项目项")
+        self.assertEqual(
+            blocks[5].payload,
+            [["名称", "数值"], ["长度", "888m"]],
+        )
+
+    def test_build_docx_applies_required_geometry_and_publication_controls(self) -> None:
+        normalized = normalize_contract_text(read_utf8(V10))
+        with TemporaryDirectory() as temp_dir:
+            output = Path(temp_dir) / "contract.docx"
+            self.assertEqual(release.build_docx(normalized, output), output)
+            doc = Document(output)
+            section = doc.sections[0]
+            self.assertEqual(round(section.page_width.mm), 210)
+            self.assertEqual(round(section.page_height.mm), 297)
+            self.assertEqual(round(section.top_margin.mm), 25)
+            self.assertEqual(round(section.right_margin.mm), 26)
+            self.assertEqual(round(section.bottom_margin.mm), 25)
+            self.assertEqual(round(section.left_margin.mm), 26)
+            self.assertEqual(round(section.header_distance.mm), 15)
+            self.assertEqual(round(section.footer_distance.mm), 15)
+
+            normal = doc.styles["Normal"]
+            self.assertEqual(normal.font.name, "宋体")
+            self.assertEqual(normal.font.size.pt, 10.5)
+            self.assertEqual(normal.paragraph_format.space_after.pt, 3)
+            self.assertEqual(normal.paragraph_format.line_spacing, 1.5)
+            self.assertEqual(
+                normal.element.rPr.rFonts.get(qn("w:eastAsia")), "宋体"
+            )
+
+            header_text = "\n".join(
+                paragraph.text for paragraph in section.header.paragraphs
+            )
+            self.assertIn("围栏施工合同", header_text)
+            footer_xml = section.footer._element.xml
+            self.assertIn("第", footer_xml)
+            self.assertIn("PAGE", footer_xml)
+            self.assertIn("页", footer_xml)
+
+            document_xml = doc._element.body.xml
+            self.assertNotIn("w:trHeight", document_xml)
+            self.assertNotIn("w:type=\"pct\"", document_xml)
+            self.assertGreaterEqual(len(doc.tables), 10)
+            for table in doc.tables:
+                with self.subTest(table=table):
+                    tbl_pr = table._tbl.tblPr
+                    tbl_width = tbl_pr.find(qn("w:tblW"))
+                    tbl_layout = tbl_pr.find(qn("w:tblLayout"))
+                    self.assertEqual(tbl_width.get(qn("w:type")), "dxa")
+                    self.assertEqual(tbl_layout.get(qn("w:type")), "fixed")
+                    self.assertIsNotNone(
+                        table.rows[0]._tr.get_or_add_trPr().find(qn("w:tblHeader"))
+                    )
+                    grid_widths = [
+                        int(column.get(qn("w:w")))
+                        for column in table._tbl.tblGrid.gridCol_lst
+                    ]
+                    self.assertEqual(
+                        sum(grid_widths), int(tbl_width.get(qn("w:w")))
+                    )
+                    for row in table.rows:
+                        self.assertEqual(
+                            [cell.width.twips for cell in row.cells], grid_widths
+                        )
+
+            attachment_titles = {
+                "附件1　工程量及报价清单",
+                "附件2　围栏施工技术规格图及补充技术要求",
+                "附件3　乙方资格、保险、结构与耐久性资料及账户资料清单",
+            }
+            for paragraph in doc.paragraphs:
+                if paragraph.text in attachment_titles:
+                    self.assertTrue(paragraph.paragraph_format.page_break_before)
+                if paragraph.text == "（以下为签署页，无正文）":
+                    self.assertTrue(paragraph.paragraph_format.page_break_before)
+                    self.assertTrue(paragraph.paragraph_format.keep_with_next)
+            styles_by_text = {
+                paragraph.text: paragraph.style.name for paragraph in doc.paragraphs
+            }
+            self.assertEqual(
+                styles_by_text["第一条　工程概况与合同文件"], "Heading 1"
+            )
+            self.assertEqual(
+                styles_by_text["附件2　围栏施工技术规格图及补充技术要求"],
+                "Heading 1",
+            )
+            self.assertEqual(
+                styles_by_text["新图纸身份及文件状态"], "Heading 2"
+            )
+
+            audit = release.audit_docx(output)
+            self.assertGreaterEqual(audit["tables"], 10)
+            self.assertGreaterEqual(audit["repeating_table_headers"], 10)
+            self.assertGreaterEqual(audit["page_breaks"], 4)
+            for key in (
+                "geometry_errors",
+                "fixed_row_heights",
+                "missing_east_asia",
+                "comments",
+                "tracked_changes",
+            ):
+                with self.subTest(key=key):
+                    self.assertEqual(audit[key], 0)
+
+            with ZipFile(output) as package:
+                names = set(package.namelist())
+                self.assertNotIn("word/comments.xml", names)
+                xml = package.read("word/document.xml").decode("utf-8")
+                self.assertNotIn("<w:ins", xml)
+                self.assertNotIn("<w:del", xml)
+
+    def test_build_docx_preserves_visible_inline_text(self) -> None:
+        sample = """# 示例合同
+
+正文含**加粗**、`代码`和[链接文字](https://example.com)。
+"""
+        with TemporaryDirectory() as temp_dir:
+            output = Path(temp_dir) / "inline.docx"
+            release.build_docx(sample, output)
+            text = "\n".join(paragraph.text for paragraph in Document(output).paragraphs)
+        self.assertIn("正文含加粗、代码和链接文字。", text)
+        self.assertNotIn("**", text)
+        self.assertNotIn("`", text)
+        self.assertNotIn("https://example.com", text)
+
+    def test_cli_docx_builds_audited_release_in_allowed_tree(self) -> None:
+        CONTRACT_TMP.mkdir(parents=True, exist_ok=True)
+        with TemporaryDirectory(dir=CONTRACT_TMP) as temp_dir:
+            output = Path(temp_dir) / "release.docx"
+            stderr = StringIO()
+            with redirect_stderr(stderr):
+                returncode = release.main(["--docx", str(output)])
+            self.assertEqual(returncode, 0, stderr.getvalue())
+            self.assertEqual(stderr.getvalue(), "")
+            self.assertTrue(output.is_file())
+            audit = release.audit_docx(output)
+            self.assertEqual(audit["geometry_errors"], 0)
+            self.assertEqual(audit["comments"], 0)
+            self.assertEqual(audit["tracked_changes"], 0)
 
     def test_old_checklist_bytes_are_exact(self) -> None:
         self.assertEqual(sha256(OLD_CHECKLIST), OLD_CHECKLIST_SHA256)
