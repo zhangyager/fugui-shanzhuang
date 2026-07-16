@@ -1,0 +1,503 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="2383.937007874016" height="1683.7795275590554" preserveAspectRatio="xMinYMin meet" viewBox="0 0 2383 1683" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="2383.937007874016" height="1683.7795275590554"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-1683)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="2383.937007874016" height="1683.7795275590554" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 0; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="28.34645669291339" y="28.34645669291339" width="2327.2440944881896" height="1627.0866141732286" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 1; fill: none; fill-rule: evenodd;"/>
+			<rect x="36.85039370078741" y="36.85039370078741" width="2310.2362204724413" height="1610.0787401574805" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.35; fill: none; fill-rule: evenodd;"/>
+			<path d="M 36.850394,158.740157 L 2347.086614,158.740157 Z" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.8;"/>
+			<text x="68.03149606299213" y="1612.913385826772" style="font-family: FenceCN; font-size: 16.6px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,3225) scale(1,-1)">西戈壁镇围栏工程</text>
+			<text x="68.03149606299213" y="1581.732283464567" style="font-family: FenceCN; font-size: 11.6px;fill: rgb(11%,30%,53%); stroke:none;" transform="translate(0,3163) scale(1,-1)">围栏标准立面及材料构造图</text>
+			<text x="2204.105511811024" y="1612.913385826772" style="font-family: FenceCN; font-size: 8.6px;fill: rgb(70%,14%,11%); stroke:none;" transform="translate(0,3225) scale(1,-1)">设计使用环境：-40℃～+43℃</text>
+			<text x="2151.655511811024" y="1581.732283464567" style="font-family: FenceCN; font-size: 7.3px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,3163) scale(1,-1)">尺寸单位：mm；标高单位：m；尺寸以标注数值为准</text>
+			<rect x="51.0236220472441" y="51.0236220472441" width="1530.708661417323" height="85.03937007874016" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.45; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="68.03149606299213" y="107.71653543307087" style="font-family: FenceCN; font-size: 8.6px;fill: rgb(11%,30%,53%); stroke:none;" transform="translate(0,215) scale(1,-1)">施工总说明</text>
+			<text x="68.03149606299213" y="82.20472440944883" style="font-family: FenceCN; font-size: 6.5px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,164) scale(1,-1)">1. 本图与《围栏工程施工合同》正文共同构成合同文件；图文不一致时按合同约定的解释顺序执行。</text>
+			<text x="68.03149606299213" y="59.52755905511812" style="font-family: FenceCN; font-size: 6.5px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,119) scale(1,-1)">2. 施工前复核放线、土质、地下水及材料证明；隐蔽部位未经甲方验收不得覆盖。</text>
+			<rect x="1615.748031496063" y="36.85039370078741" width="731.3385826771655" height="121.88976377952756" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.6; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<path d="M 1615.748031,76.535433 L 2347.086614,76.535433 Z" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.35;"/>
+			<path d="M 1615.748031,116.220472 L 2347.086614,116.220472 Z" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.35;"/>
+			<path d="M 1751.811024,36.850394 L 1751.811024,158.740157 Z" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.35;"/>
+			<path d="M 1964.409449,36.850394 L 1964.409449,158.740157 Z" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.35;"/>
+			<path d="M 2108.976378,36.850394 L 2108.976378,158.740157 Z" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.35;"/>
+			<text x="1624.2519685039372" y="130.3937007874016" style="font-family: FenceCN; font-size: 6.2px;fill: rgb(42%,46%,50%); stroke:none;" transform="translate(0,260) scale(1,-1)">文件性质</text>
+			<text x="1760.3149606299214" y="130.3937007874016" style="font-family: FenceCN; font-size: 7.8px;fill: rgb(11%,30%,53%); stroke:none;" transform="translate(0,260) scale(1,-1)">合同施工图</text>
+			<text x="1972.913385826772" y="130.3937007874016" style="font-family: FenceCN; font-size: 6.2px;fill: rgb(42%,46%,50%); stroke:none;" transform="translate(0,260) scale(1,-1)">图号</text>
+			<text x="2023.937007874016" y="130.3937007874016" style="font-family: FenceCN; font-size: 9.1px;fill: rgb(11%,30%,53%); stroke:none;" transform="translate(0,260) scale(1,-1)">J-01</text>
+			<text x="2117.48031496063" y="130.3937007874016" style="font-family: FenceCN; font-size: 6.2px;fill: rgb(42%,46%,50%); stroke:none;" transform="translate(0,260) scale(1,-1)">状态</text>
+			<text x="2165.6692913385828" y="130.3937007874016" style="font-family: FenceCN; font-size: 7.6px;fill: rgb(70%,14%,11%); stroke:none;" transform="translate(0,260) scale(1,-1)">供施工使用</text>
+			<text x="1624.2519685039372" y="90.70866141732284" style="font-family: FenceCN; font-size: 6.2px;fill: rgb(42%,46%,50%); stroke:none;" transform="translate(0,181) scale(1,-1)">当前标识</text>
+			<text x="1760.3149606299214" y="90.70866141732284" style="font-family: FenceCN; font-size: 8.6px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,181) scale(1,-1)">1.1</text>
+			<text x="1972.913385826772" y="90.70866141732284" style="font-family: FenceCN; font-size: 6.2px;fill: rgb(42%,46%,50%); stroke:none;" transform="translate(0,181) scale(1,-1)">比例</text>
+			<text x="2023.937007874016" y="90.70866141732284" style="font-family: FenceCN; font-size: 7.0px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,181) scale(1,-1)">见图</text>
+			<text x="2117.48031496063" y="90.70866141732284" style="font-family: FenceCN; font-size: 6.2px;fill: rgb(42%,46%,50%); stroke:none;" transform="translate(0,181) scale(1,-1)">日期</text>
+			<text x="2165.6692913385828" y="90.70866141732284" style="font-family: FenceCN; font-size: 7.0px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,181) scale(1,-1)">签署日</text>
+			<text x="1624.2519685039372" y="51.0236220472441" style="font-family: FenceCN; font-size: 6.2px;fill: rgb(42%,46%,50%); stroke:none;" transform="translate(0,102) scale(1,-1)">甲方确认</text>
+			<text x="1760.3149606299214" y="51.0236220472441" style="font-family: FenceCN; font-size: 7.0px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,102) scale(1,-1)">____________</text>
+			<text x="1972.913385826772" y="51.0236220472441" style="font-family: FenceCN; font-size: 6.2px;fill: rgb(42%,46%,50%); stroke:none;" transform="translate(0,102) scale(1,-1)">乙方盖章</text>
+			<text x="2023.937007874016" y="51.0236220472441" style="font-family: FenceCN; font-size: 7.0px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,102) scale(1,-1)">____________</text>
+			<text x="2117.48031496063" y="51.0236220472441" style="font-family: FenceCN; font-size: 6.2px;fill: rgb(42%,46%,50%); stroke:none;" transform="translate(0,102) scale(1,-1)">结构复核</text>
+			<text x="2165.6692913385828" y="51.0236220472441" style="font-family: FenceCN; font-size: 7.0px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,102) scale(1,-1)">____________</text>
+			<rect x="62.36220472440945" y="1533.5433070866143" width="1417.3228346456694" height="19.842519685039406" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.45; fill: rgb(91%,94%,98%); fill-rule: evenodd;"/>
+			<text x="70.86614173228347" y="1538.3622047244098" style="font-family: FenceCN; font-size: 9.6px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,3076) scale(1,-1)">1  标准立面  S=1:10</text>
+			<path d="M 164.409449,581.102362 L 1162.204724,581.102362 Z" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.8;"/>
+			<path d="M 164.409449,581.102362 L 178.582677,572.598425 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 187.086614,581.102362 L 201.259843,572.598425 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 209.76378,581.102362 L 223.937008,572.598425 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 232.440945,581.102362 L 246.614173,572.598425 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 255.11811,581.102362 L 269.291339,572.598425 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 277.795276,581.102362 L 291.968504,572.598425 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 300.472441,581.102362 L 314.645669,572.598425 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 323.149606,581.102362 L 337.322835,572.598425 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 345.826772,581.102362 L 360,572.598425 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 368.503937,581.102362 L 382.677165,572.598425 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 391.181102,581.102362 L 405.354331,572.598425 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 413.858268,581.102362 L 428.031496,572.598425 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 436.535433,581.102362 L 450.708661,572.598425 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 459.212598,581.102362 L 473.385827,572.598425 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 481.889764,581.102362 L 496.062992,572.598425 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 504.566929,581.102362 L 518.740157,572.598425 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 527.244094,581.102362 L 541.417323,572.598425 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 549.92126,581.102362 L 564.094488,572.598425 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 572.598425,581.102362 L 586.771654,572.598425 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 595.275591,581.102362 L 609.448819,572.598425 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 617.952756,581.102362 L 632.125984,572.598425 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 640.629921,581.102362 L 654.80315,572.598425 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 663.307087,581.102362 L 677.480315,572.598425 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 685.984252,581.102362 L 700.15748,572.598425 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 708.661417,581.102362 L 722.834646,572.598425 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 731.338583,581.102362 L 745.511811,572.598425 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 754.015748,581.102362 L 768.188976,572.598425 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 776.692913,581.102362 L 790.866142,572.598425 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 799.370079,581.102362 L 813.543307,572.598425 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 822.047244,581.102362 L 836.220472,572.598425 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 844.724409,581.102362 L 858.897638,572.598425 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 867.401575,581.102362 L 881.574803,572.598425 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 890.07874,581.102362 L 904.251969,572.598425 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 912.755906,581.102362 L 926.929134,572.598425 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 935.433071,581.102362 L 949.606299,572.598425 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 958.110236,581.102362 L 972.283465,572.598425 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 980.787402,581.102362 L 994.96063,572.598425 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 1003.464567,581.102362 L 1017.637795,572.598425 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 1026.141732,581.102362 L 1040.314961,572.598425 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 1048.818898,581.102362 L 1062.992126,572.598425 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 1071.496063,581.102362 L 1085.669291,572.598425 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 1094.173228,581.102362 L 1108.346457,572.598425 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 1116.850394,581.102362 L 1131.023622,572.598425 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 1139.527559,581.102362 L 1153.700787,572.598425 Z" style="stroke: rgb(42%,46%,50%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<rect x="227.3385826771654" y="581.1023622047245" width="21.543307086614163" height="807.8740157480316" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(94%,94%,95%); fill-rule: evenodd;"/>
+			<text x="234.31023622047246" y="1411.6535433070867" style="font-family: FenceCN; font-size: 7.6px;fill: rgb(11%,30%,53%); stroke:none;" transform="translate(0,2823) scale(1,-1)">P1</text>
+			<rect x="1035.212598425197" y="581.1023622047245" width="21.543307086614277" height="807.8740157480316" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(94%,94%,95%); fill-rule: evenodd;"/>
+			<text x="1042.184251968504" y="1411.6535433070867" style="font-family: FenceCN; font-size: 7.6px;fill: rgb(11%,30%,53%); stroke:none;" transform="translate(0,2823) scale(1,-1)">P1</text>
+			<rect x="254.55118110236222" y="594.5669291338584" width="774.9921259842521" height="686.6929133858268" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.8; fill: none; fill-rule: evenodd;"/>
+			<rect x="265.8897637795276" y="617.244094488189" width="752.3149606299213" height="496.771653543307" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.4; fill: rgb(86%,93%,90%); fill-rule: evenodd;"/>
+			<path d="M 265.889764,1085.669291 L 294.23622,1114.015748 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 265.889764,1054.488189 L 325.417323,1114.015748 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 265.889764,1023.307087 L 356.598425,1114.015748 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 265.889764,992.125984 L 387.779528,1114.015748 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 265.889764,960.944882 L 418.96063,1114.015748 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 265.889764,929.76378 L 450.141732,1114.015748 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 265.889764,898.582677 L 481.322835,1114.015748 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 265.889764,867.401575 L 512.503937,1114.015748 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 265.889764,836.220472 L 543.685039,1114.015748 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 265.889764,805.03937 L 574.866142,1114.015748 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 265.889764,773.858268 L 606.047244,1114.015748 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 265.889764,742.677165 L 637.228346,1114.015748 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 265.889764,711.496063 L 668.409449,1114.015748 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 265.889764,680.314961 L 699.590551,1114.015748 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 265.889764,649.133858 L 730.771654,1114.015748 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 265.889764,617.952756 L 761.952756,1114.015748 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 296.362205,617.244094 L 793.133858,1114.015748 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 327.543307,617.244094 L 824.314961,1114.015748 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 358.724409,617.244094 L 855.496063,1114.015748 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 389.905512,617.244094 L 886.677165,1114.015748 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 421.086614,617.244094 L 917.858268,1114.015748 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 452.267717,617.244094 L 949.03937,1114.015748 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 483.448819,617.244094 L 980.220472,1114.015748 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 514.629921,617.244094 L 1011.401575,1114.015748 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 545.811024,617.244094 L 1018.204724,1089.637795 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 576.992126,617.244094 L 1018.204724,1058.456693 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 608.173228,617.244094 L 1018.204724,1027.275591 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 639.354331,617.244094 L 1018.204724,996.094488 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 670.535433,617.244094 L 1018.204724,964.913386 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 701.716535,617.244094 L 1018.204724,933.732283 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 732.897638,617.244094 L 1018.204724,902.551181 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 764.07874,617.244094 L 1018.204724,871.370079 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 795.259843,617.244094 L 1018.204724,840.188976 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 826.440945,617.244094 L 1018.204724,809.007874 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 857.622047,617.244094 L 1018.204724,777.826772 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 888.80315,617.244094 L 1018.204724,746.645669 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 919.984252,617.244094 L 1018.204724,715.464567 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 951.165354,617.244094 L 1018.204724,684.283465 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 982.346457,617.244094 L 1018.204724,653.102362 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 1013.527559,617.244094 L 1018.204724,621.92126 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 268.724409,617.244094 L 265.889764,620.07874 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 299.905512,617.244094 L 265.889764,651.259843 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 331.086614,617.244094 L 265.889764,682.440945 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 362.267717,617.244094 L 265.889764,713.622047 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 393.448819,617.244094 L 265.889764,744.80315 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 424.629921,617.244094 L 265.889764,775.984252 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 455.811024,617.244094 L 265.889764,807.165354 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 486.992126,617.244094 L 265.889764,838.346457 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 518.173228,617.244094 L 265.889764,869.527559 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 549.354331,617.244094 L 265.889764,900.708661 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 580.535433,617.244094 L 265.889764,931.889764 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 611.716535,617.244094 L 265.889764,963.070866 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 642.897638,617.244094 L 265.889764,994.251969 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 674.07874,617.244094 L 265.889764,1025.433071 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 705.259843,617.244094 L 265.889764,1056.614173 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 736.440945,617.244094 L 265.889764,1087.795276 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 767.622047,617.244094 L 270.850394,1114.015748 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 798.80315,617.244094 L 302.031496,1114.015748 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 829.984252,617.244094 L 333.212598,1114.015748 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 861.165354,617.244094 L 364.393701,1114.015748 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 892.346457,617.244094 L 395.574803,1114.015748 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 923.527559,617.244094 L 426.755906,1114.015748 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 954.708661,617.244094 L 457.937008,1114.015748 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 985.889764,617.244094 L 489.11811,1114.015748 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 1017.070866,617.244094 L 520.299213,1114.015748 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 1018.204724,647.291339 L 551.480315,1114.015748 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 1018.204724,678.472441 L 582.661417,1114.015748 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 1018.204724,709.653543 L 613.84252,1114.015748 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 1018.204724,740.834646 L 645.023622,1114.015748 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 1018.204724,772.015748 L 676.204724,1114.015748 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 1018.204724,803.19685 L 707.385827,1114.015748 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 1018.204724,834.377953 L 738.566929,1114.015748 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 1018.204724,865.559055 L 769.748031,1114.015748 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 1018.204724,896.740157 L 800.929134,1114.015748 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 1018.204724,927.92126 L 832.110236,1114.015748 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 1018.204724,959.102362 L 863.291339,1114.015748 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 1018.204724,990.283465 L 894.472441,1114.015748 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 1018.204724,1021.464567 L 925.653543,1114.015748 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 1018.204724,1052.645669 L 956.834646,1114.015748 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 1018.204724,1083.826772 L 988.015748,1114.015748 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<rect x="265.8897637795276" y="1128.188976377953" width="752.3149606299213" height="141.732283464567" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.4; fill: rgb(86%,93%,90%); fill-rule: evenodd;"/>
+			<path d="M 265.889764,1241.574803 L 294.23622,1269.92126 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 265.889764,1210.393701 L 325.417323,1269.92126 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 265.889764,1179.212598 L 356.598425,1269.92126 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 265.889764,1148.031496 L 387.779528,1269.92126 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 277.228346,1128.188976 L 418.96063,1269.92126 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 308.409449,1128.188976 L 450.141732,1269.92126 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 339.590551,1128.188976 L 481.322835,1269.92126 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 370.771654,1128.188976 L 512.503937,1269.92126 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 401.952756,1128.188976 L 543.685039,1269.92126 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 433.133858,1128.188976 L 574.866142,1269.92126 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 464.314961,1128.188976 L 606.047244,1269.92126 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 495.496063,1128.188976 L 637.228346,1269.92126 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 526.677165,1128.188976 L 668.409449,1269.92126 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 557.858268,1128.188976 L 699.590551,1269.92126 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 589.03937,1128.188976 L 730.771654,1269.92126 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 620.220472,1128.188976 L 761.952756,1269.92126 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 651.401575,1128.188976 L 793.133858,1269.92126 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 682.582677,1128.188976 L 824.314961,1269.92126 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 713.76378,1128.188976 L 855.496063,1269.92126 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 744.944882,1128.188976 L 886.677165,1269.92126 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 776.125984,1128.188976 L 917.858268,1269.92126 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 807.307087,1128.188976 L 949.03937,1269.92126 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 838.488189,1128.188976 L 980.220472,1269.92126 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 869.669291,1128.188976 L 1011.401575,1269.92126 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 900.850394,1128.188976 L 1018.204724,1245.543307 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 932.031496,1128.188976 L 1018.204724,1214.362205 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 963.212598,1128.188976 L 1018.204724,1183.181102 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 994.393701,1128.188976 L 1018.204724,1152 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 268.724409,1128.188976 L 265.889764,1131.023622 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 299.905512,1128.188976 L 265.889764,1162.204724 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 331.086614,1128.188976 L 265.889764,1193.385827 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 362.267717,1128.188976 L 265.889764,1224.566929 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 393.448819,1128.188976 L 265.889764,1255.748031 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 424.629921,1128.188976 L 282.897638,1269.92126 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 455.811024,1128.188976 L 314.07874,1269.92126 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 486.992126,1128.188976 L 345.259843,1269.92126 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 518.173228,1128.188976 L 376.440945,1269.92126 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 549.354331,1128.188976 L 407.622047,1269.92126 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 580.535433,1128.188976 L 438.80315,1269.92126 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 611.716535,1128.188976 L 469.984252,1269.92126 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 642.897638,1128.188976 L 501.165354,1269.92126 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 674.07874,1128.188976 L 532.346457,1269.92126 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 705.259843,1128.188976 L 563.527559,1269.92126 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 736.440945,1128.188976 L 594.708661,1269.92126 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 767.622047,1128.188976 L 625.889764,1269.92126 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 798.80315,1128.188976 L 657.070866,1269.92126 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 829.984252,1128.188976 L 688.251969,1269.92126 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 861.165354,1128.188976 L 719.433071,1269.92126 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 892.346457,1128.188976 L 750.614173,1269.92126 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 923.527559,1128.188976 L 781.795276,1269.92126 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 954.708661,1128.188976 L 812.976378,1269.92126 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 985.889764,1128.188976 L 844.15748,1269.92126 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 1017.070866,1128.188976 L 875.338583,1269.92126 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 1018.204724,1158.23622 L 906.519685,1269.92126 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 1018.204724,1189.417323 L 937.700787,1269.92126 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 1018.204724,1220.598425 L 968.88189,1269.92126 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 1018.204724,1251.779528 L 1000.062992,1269.92126 Z" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<rect x="254.55118110236222" y="594.5669291338584" width="774.9921259842521" height="22.67716535433067" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(86%,93%,90%); fill-rule: evenodd;"/>
+			<rect x="254.55118110236222" y="1114.0157480314963" width="774.9921259842521" height="11.338582677165277" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(86%,93%,90%); fill-rule: evenodd;"/>
+			<rect x="254.55118110236222" y="1269.9212598425197" width="774.9921259842521" height="11.338582677165277" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(86%,93%,90%); fill-rule: evenodd;"/>
+			<rect x="636.3779527559055" y="617.244094488189" width="11.338582677165391" height="664.0157480314962" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.5; fill: rgb(86%,93%,90%); fill-rule: evenodd;"/>
+			<rect x="260.2204724409449" y="1281.2598425196852" width="763.6535433070867" height="107.71653543307093" style="stroke: rgb(11%,43%,31%); stroke-linecap: butt; stroke-width: 0.4; fill: rgb(86%,93%,90%); fill-rule: evenodd;"/>
+			<path d="M 260.220472,1383.307087 L 265.889764,1388.976378 Z" style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 260.220472,1360.629921 L 288.566929,1388.976378 Z" style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 260.220472,1337.952756 L 311.244094,1388.976378 Z" style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 260.220472,1315.275591 L 333.92126,1388.976378 Z" style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 260.220472,1292.598425 L 356.598425,1388.976378 Z" style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 271.559055,1281.259843 L 379.275591,1388.976378 Z" style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 294.23622,1281.259843 L 401.952756,1388.976378 Z" style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 316.913386,1281.259843 L 424.629921,1388.976378 Z" style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 339.590551,1281.259843 L 447.307087,1388.976378 Z" style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 362.267717,1281.259843 L 469.984252,1388.976378 Z" style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 384.944882,1281.259843 L 492.661417,1388.976378 Z" style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 407.622047,1281.259843 L 515.338583,1388.976378 Z" style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 430.299213,1281.259843 L 538.015748,1388.976378 Z" style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 452.976378,1281.259843 L 560.692913,1388.976378 Z" style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 475.653543,1281.259843 L 583.370079,1388.976378 Z" style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 498.330709,1281.259843 L 606.047244,1388.976378 Z" style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 521.007874,1281.259843 L 628.724409,1388.976378 Z" style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 543.685039,1281.259843 L 651.401575,1388.976378 Z" style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 566.362205,1281.259843 L 674.07874,1388.976378 Z" style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 589.03937,1281.259843 L 696.755906,1388.976378 Z" style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 611.716535,1281.259843 L 719.433071,1388.976378 Z" style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 634.393701,1281.259843 L 742.110236,1388.976378 Z" style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 657.070866,1281.259843 L 764.787402,1388.976378 Z" style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 679.748031,1281.259843 L 787.464567,1388.976378 Z" style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 702.425197,1281.259843 L 810.141732,1388.976378 Z" style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 725.102362,1281.259843 L 832.818898,1388.976378 Z" style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 747.779528,1281.259843 L 855.496063,1388.976378 Z" style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 770.456693,1281.259843 L 878.173228,1388.976378 Z" style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 793.133858,1281.259843 L 900.850394,1388.976378 Z" style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 815.811024,1281.259843 L 923.527559,1388.976378 Z" style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 838.488189,1281.259843 L 946.204724,1388.976378 Z" style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 861.165354,1281.259843 L 968.88189,1388.976378 Z" style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 883.84252,1281.259843 L 991.559055,1388.976378 Z" style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 906.519685,1281.259843 L 1014.23622,1388.976378 Z" style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 929.19685,1281.259843 L 1023.874016,1375.937008 Z" style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 951.874016,1281.259843 L 1023.874016,1353.259843 Z" style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 974.551181,1281.259843 L 1023.874016,1330.582677 Z" style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 997.228346,1281.259843 L 1023.874016,1307.905512 Z" style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 1019.905512,1281.259843 L 1023.874016,1285.228346 Z" style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 277.228346,1281.259843 L 260.220472,1298.267717 Z" style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 299.905512,1281.259843 L 260.220472,1320.944882 Z" style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 322.582677,1281.259843 L 260.220472,1343.622047 Z" style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 345.259843,1281.259843 L 260.220472,1366.299213 Z" style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 367.937008,1281.259843 L 260.220472,1388.976378 Z" style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 390.614173,1281.259843 L 282.897638,1388.976378 Z" style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 413.291339,1281.259843 L 305.574803,1388.976378 Z" style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 435.968504,1281.259843 L 328.251969,1388.976378 Z" style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 458.645669,1281.259843 L 350.929134,1388.976378 Z" style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 481.322835,1281.259843 L 373.606299,1388.976378 Z" style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 504,1281.259843 L 396.283465,1388.976378 Z" style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 526.677165,1281.259843 L 418.96063,1388.976378 Z" style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 549.354331,1281.259843 L 441.637795,1388.976378 Z" style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 572.031496,1281.259843 L 464.314961,1388.976378 Z" style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 594.708661,1281.259843 L 486.992126,1388.976378 Z" style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 617.385827,1281.259843 L 509.669291,1388.976378 Z" style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 640.062992,1281.259843 L 532.346457,1388.976378 Z" style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 662.740157,1281.259843 L 555.023622,1388.976378 Z" style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 685.417323,1281.259843 L 577.700787,1388.976378 Z" style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 708.094488,1281.259843 L 600.377953,1388.976378 Z" style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 730.771654,1281.259843 L 623.055118,1388.976378 Z" style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 753.448819,1281.259843 L 645.732283,1388.976378 Z" style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 776.125984,1281.259843 L 668.409449,1388.976378 Z" style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 798.80315,1281.259843 L 691.086614,1388.976378 Z" style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 821.480315,1281.259843 L 713.76378,1388.976378 Z" style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 844.15748,1281.259843 L 736.440945,1388.976378 Z" style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 866.834646,1281.259843 L 759.11811,1388.976378 Z" style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 889.511811,1281.259843 L 781.795276,1388.976378 Z" style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 912.188976,1281.259843 L 804.472441,1388.976378 Z" style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 934.866142,1281.259843 L 827.149606,1388.976378 Z" style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 957.543307,1281.259843 L 849.826772,1388.976378 Z" style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 980.220472,1281.259843 L 872.503937,1388.976378 Z" style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 1002.897638,1281.259843 L 895.181102,1388.976378 Z" style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 1023.874016,1282.96063 L 917.858268,1388.976378 Z" style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 1023.874016,1305.637795 L 940.535433,1388.976378 Z" style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 1023.874016,1328.314961 L 963.212598,1388.976378 Z" style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 1023.874016,1350.992126 L 985.889764,1388.976378 Z" style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 1023.874016,1373.669291 L 1008.566929,1388.976378 Z" style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 238.110236,581.102362 L 238.110236,518.740157 Z" style="stroke: rgb(8%,34%,65%); stroke-linecap: butt; stroke-width: 0.3;"/>
+			<path d="M 1045.984252,581.102362 L 1045.984252,518.740157 Z" style="stroke: rgb(8%,34%,65%); stroke-linecap: butt; stroke-width: 0.3;"/>
+			<path d="M 238.110236,518.740157 L 1045.984252,518.740157 Z" style="stroke: rgb(8%,34%,65%); stroke-linecap: butt; stroke-width: 0.35;"/>
+			<polygon points="238.1102 518.7402, 231.874 522.7937, 231.874 514.6866" style="stroke: rgb(8%,34%,65%); stroke-linecap: butt; stroke-width: 0.25; fill: rgb(8%,34%,65%); fill-rule: evenodd;"/>
+			<polygon points="1045.984 518.7402, 1052.22 522.7937, 1052.22 514.6866" style="stroke: rgb(8%,34%,65%); stroke-linecap: butt; stroke-width: 0.25; fill: rgb(8%,34%,65%); fill-rule: evenodd;"/>
+			<text x="600.6472440944883" y="524.9763779527559" style="font-family: FenceCN; font-size: 7.2px;fill: rgb(8%,34%,65%); stroke:none;" transform="translate(0,1049) scale(1,-1)">3000 柱中心距（最大值）</text>
+			<path d="M 254.551181,1281.259843 L 254.551181,1332.283465 Z" style="stroke: rgb(8%,34%,65%); stroke-linecap: butt; stroke-width: 0.3;"/>
+			<path d="M 1029.543307,1281.259843 L 1029.543307,1332.283465 Z" style="stroke: rgb(8%,34%,65%); stroke-linecap: butt; stroke-width: 0.3;"/>
+			<path d="M 254.551181,1332.283465 L 1029.543307,1332.283465 Z" style="stroke: rgb(8%,34%,65%); stroke-linecap: butt; stroke-width: 0.35;"/>
+			<polygon points="254.5512 1332.283, 248.315 1336.337, 248.315 1328.23" style="stroke: rgb(8%,34%,65%); stroke-linecap: butt; stroke-width: 0.25; fill: rgb(8%,34%,65%); fill-rule: evenodd;"/>
+			<polygon points="1029.543 1332.283, 1035.78 1336.337, 1035.78 1328.23" style="stroke: rgb(8%,34%,65%); stroke-linecap: butt; stroke-width: 0.25; fill: rgb(8%,34%,65%); fill-rule: evenodd;"/>
+			<text x="611.4472440944883" y="1338.5196850393702" style="font-family: FenceCN; font-size: 7.2px;fill: rgb(8%,34%,65%); stroke:none;" transform="translate(0,2677) scale(1,-1)">2880 面板加工宽度</text>
+			<path d="M 238.110236,581.102362 L 155.905512,581.102362 Z" style="stroke: rgb(8%,34%,65%); stroke-linecap: butt; stroke-width: 0.3;"/>
+			<path d="M 238.110236,1388.976378 L 155.905512,1388.976378 Z" style="stroke: rgb(8%,34%,65%); stroke-linecap: butt; stroke-width: 0.3;"/>
+			<path d="M 155.905512,581.102362 L 155.905512,1388.976378 Z" style="stroke: rgb(8%,34%,65%); stroke-linecap: butt; stroke-width: 0.35;"/>
+			<polygon points="155.9055 581.1024, 151.852 574.8661, 159.9591 574.8661" style="stroke: rgb(8%,34%,65%); stroke-linecap: butt; stroke-width: 0.25; fill: rgb(8%,34%,65%); fill-rule: evenodd;"/>
+			<polygon points="155.9055 1388.976, 151.852 1395.213, 159.9591 1395.213" style="stroke: rgb(8%,34%,65%); stroke-linecap: butt; stroke-width: 0.25; fill: rgb(8%,34%,65%); fill-rule: evenodd;"/>
+			<text x="143.03622047244096" y="985.0393700787403" style="font-family: FenceCN; font-size: 7.2px;fill: rgb(8%,34%,65%); stroke:none;" transform="translate(0,1970) scale(1,-1)">3000</text>
+			<path d="M 1045.984252,581.102362 L 1116.850394,581.102362 Z" style="stroke: rgb(8%,34%,65%); stroke-linecap: butt; stroke-width: 0.3;"/>
+			<path d="M 1045.984252,1281.259843 L 1116.850394,1281.259843 Z" style="stroke: rgb(8%,34%,65%); stroke-linecap: butt; stroke-width: 0.3;"/>
+			<path d="M 1116.850394,581.102362 L 1116.850394,1281.259843 Z" style="stroke: rgb(8%,34%,65%); stroke-linecap: butt; stroke-width: 0.35;"/>
+			<polygon points="1116.85 581.1024, 1112.797 574.8661, 1120.904 574.8661" style="stroke: rgb(8%,34%,65%); stroke-linecap: butt; stroke-width: 0.25; fill: rgb(8%,34%,65%); fill-rule: evenodd;"/>
+			<polygon points="1116.85 1281.26, 1112.797 1287.496, 1120.904 1287.496" style="stroke: rgb(8%,34%,65%); stroke-linecap: butt; stroke-width: 0.25; fill: rgb(8%,34%,65%); fill-rule: evenodd;"/>
+			<text x="1103.9811023622049" y="931.1811023622048" style="font-family: FenceCN; font-size: 7.2px;fill: rgb(8%,34%,65%); stroke:none;" transform="translate(0,1862) scale(1,-1)">2600</text>
+			<path d="M 1045.984252,1281.259843 L 1167.874016,1281.259843 Z" style="stroke: rgb(8%,34%,65%); stroke-linecap: butt; stroke-width: 0.3;"/>
+			<path d="M 1045.984252,1388.976378 L 1167.874016,1388.976378 Z" style="stroke: rgb(8%,34%,65%); stroke-linecap: butt; stroke-width: 0.3;"/>
+			<path d="M 1167.874016,1281.259843 L 1167.874016,1388.976378 Z" style="stroke: rgb(8%,34%,65%); stroke-linecap: butt; stroke-width: 0.35;"/>
+			<polygon points="1167.874 1281.26, 1163.82 1275.024, 1171.928 1275.024" style="stroke: rgb(8%,34%,65%); stroke-linecap: butt; stroke-width: 0.25; fill: rgb(8%,34%,65%); fill-rule: evenodd;"/>
+			<polygon points="1167.874 1388.976, 1163.82 1395.213, 1171.928 1395.213" style="stroke: rgb(8%,34%,65%); stroke-linecap: butt; stroke-width: 0.25; fill: rgb(8%,34%,65%); fill-rule: evenodd;"/>
+			<text x="1156.804724409449" y="1335.1181102362207" style="font-family: FenceCN; font-size: 7.2px;fill: rgb(8%,34%,65%); stroke:none;" transform="translate(0,2670) scale(1,-1)">400</text>
+			<path d="M 1045.984252,581.102362 L 1218.897638,581.102362 Z" style="stroke: rgb(8%,34%,65%); stroke-linecap: butt; stroke-width: 0.3;"/>
+			<path d="M 1045.984252,1119.685039 L 1218.897638,1119.685039 Z" style="stroke: rgb(8%,34%,65%); stroke-linecap: butt; stroke-width: 0.3;"/>
+			<path d="M 1218.897638,581.102362 L 1218.897638,1119.685039 Z" style="stroke: rgb(8%,34%,65%); stroke-linecap: butt; stroke-width: 0.35;"/>
+			<polygon points="1218.898 581.1024, 1214.844 574.8661, 1222.951 574.8661" style="stroke: rgb(8%,34%,65%); stroke-linecap: butt; stroke-width: 0.25; fill: rgb(8%,34%,65%); fill-rule: evenodd;"/>
+			<polygon points="1218.898 1119.685, 1214.844 1125.921, 1222.951 1125.921" style="stroke: rgb(8%,34%,65%); stroke-linecap: butt; stroke-width: 0.25; fill: rgb(8%,34%,65%); fill-rule: evenodd;"/>
+			<text x="1206.028346456693" y="850.3937007874017" style="font-family: FenceCN; font-size: 7.2px;fill: rgb(8%,34%,65%); stroke:none;" transform="translate(0,1700) scale(1,-1)">2000</text>
+			<path d="M 238.110236,581.102362 L 201.259843,581.102362 Z" style="stroke: rgb(8%,34%,65%); stroke-linecap: butt; stroke-width: 0.3;"/>
+			<path d="M 238.110236,594.566929 L 201.259843,594.566929 Z" style="stroke: rgb(8%,34%,65%); stroke-linecap: butt; stroke-width: 0.3;"/>
+			<path d="M 201.259843,581.102362 L 201.259843,594.566929 Z" style="stroke: rgb(8%,34%,65%); stroke-linecap: butt; stroke-width: 0.35;"/>
+			<polygon points="201.2598 581.1024, 197.2063 574.8661, 205.3134 574.8661" style="stroke: rgb(8%,34%,65%); stroke-linecap: butt; stroke-width: 0.25; fill: rgb(8%,34%,65%); fill-rule: evenodd;"/>
+			<polygon points="201.2598 594.5669, 197.2063 600.8031, 205.3134 600.8031" style="stroke: rgb(8%,34%,65%); stroke-linecap: butt; stroke-width: 0.25; fill: rgb(8%,34%,65%); fill-rule: evenodd;"/>
+			<text x="184.79055118110236" y="587.8346456692914" style="font-family: FenceCN; font-size: 7.2px;fill: rgb(8%,34%,65%); stroke:none;" transform="translate(0,1175) scale(1,-1)">50±20</text>
+			<text x="600.0722440944883" y="1408.8188976377953" style="font-family: FenceCN; font-size: 7.3px;fill: rgb(70%,14%,11%); stroke:none;" transform="translate(0,2817) scale(1,-1)">M2 外倾弧形防攀网 t=1.2</text>
+			<text x="277.2283464566929" y="603.0708661417324" style="font-family: FenceCN; font-size: 6.5px;fill: rgb(11%,43%,31%); stroke:none;" transform="translate(0,1206) scale(1,-1)">B1 40×80×2.5</text>
+			<text x="277.2283464566929" y="1131.0236220472443" style="font-family: FenceCN; font-size: 6.5px;fill: rgb(11%,43%,31%); stroke:none;" transform="translate(0,2262) scale(1,-1)">B2 40×40×2.5</text>
+			<text x="656.220472440945" y="1224.5669291338584" style="font-family: FenceCN; font-size: 6.5px;fill: rgb(11%,30%,53%); stroke:none;" transform="translate(0,2449) scale(1,-1)">C1 中竖撑</text>
+			<text x="614.0472440944883" y="555.5905511811025" style="font-family: FenceCN; font-size: 7.0px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,1111) scale(1,-1)">完成地面 ±0.000</text>
+			<rect x="1199.0551181102364" y="1533.5433070866143" width="283.464566929134" height="19.842519685039406" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.45; fill: rgb(91%,94%,98%); fill-rule: evenodd;"/>
+			<text x="1207.5590551181103" y="1538.3622047244098" style="font-family: FenceCN; font-size: 9.6px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,3076) scale(1,-1)">2  顶部侧视</text>
+			<rect x="1329.448818897638" y="575.4330708661417" width="22.677165354330782" height="651.968503937008" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(94%,94%,95%); fill-rule: evenodd;"/>
+			<polyline points="1340.787 1162.205, 1397.48 1133.858, 1428.661 1062.992, 1428.661 958.1102" style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 1.1; fill: None; fill-rule: evenodd;"/>
+			<path d="M 1374.80315,980.787402 L 1425.826772,960.944882 Z" style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 0.35;"/>
+			<path d="M 1374.80315,1014.80315 L 1425.826772,994.96063 Z" style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 0.35;"/>
+			<path d="M 1374.80315,1048.818898 L 1425.826772,1028.976378 Z" style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 0.35;"/>
+			<path d="M 1374.80315,1082.834646 L 1425.826772,1062.992126 Z" style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 0.35;"/>
+			<path d="M 1374.80315,1116.850394 L 1425.826772,1097.007874 Z" style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 0.35;"/>
+			<text x="1317.3374015748032" y="1255.748031496063" style="font-family: FenceCN; font-size: 6.7px;fill: rgb(70%,14%,11%); stroke:none;" transform="translate(0,2511) scale(1,-1)">外倾方向须一致</text>
+			<text x="1320.6874015748033" y="1221.732283464567" style="font-family: FenceCN; font-size: 6.7px;fill: rgb(70%,14%,11%); stroke:none;" transform="translate(0,2443) scale(1,-1)">现场不得反装</text>
+			<path d="M 1428.661417,958.110236 L 1476.850394,958.110236 Z" style="stroke: rgb(8%,34%,65%); stroke-linecap: butt; stroke-width: 0.3;"/>
+			<path d="M 1428.661417,1162.204724 L 1476.850394,1162.204724 Z" style="stroke: rgb(8%,34%,65%); stroke-linecap: butt; stroke-width: 0.3;"/>
+			<path d="M 1476.850394,958.110236 L 1476.850394,1162.204724 Z" style="stroke: rgb(8%,34%,65%); stroke-linecap: butt; stroke-width: 0.35;"/>
+			<polygon points="1476.85 958.1102, 1472.797 951.874, 1480.904 951.874" style="stroke: rgb(8%,34%,65%); stroke-linecap: butt; stroke-width: 0.25; fill: rgb(8%,34%,65%); fill-rule: evenodd;"/>
+			<polygon points="1476.85 1162.205, 1472.797 1168.441, 1480.904 1168.441" style="stroke: rgb(8%,34%,65%); stroke-linecap: butt; stroke-width: 0.25; fill: rgb(8%,34%,65%); fill-rule: evenodd;"/>
+			<text x="1465.7811023622048" y="1060.1574803149608" style="font-family: FenceCN; font-size: 7.2px;fill: rgb(8%,34%,65%); stroke:none;" transform="translate(0,2120) scale(1,-1)">400</text>
+			<text x="1284.7216535433072" y="901.4173228346458" style="font-family: FenceCN; font-size: 6.3px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,1802) scale(1,-1)">P1 80×80×3.0</text>
+			<rect x="1508.0314960629923" y="1533.5433070866143" width="810.7086614173229" height="19.842519685039406" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.45; fill: rgb(91%,94%,98%); fill-rule: evenodd;"/>
+			<text x="1516.5354330708662" y="1538.3622047244098" style="font-family: FenceCN; font-size: 9.6px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,3076) scale(1,-1)">3  材料及构件控制表</text>
+			<rect x="1508.0314960629923" y="1461.2598425196852" width="810.7086614173229" height="63.77952755905517" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 0; fill: rgb(91%,94%,98%); fill-rule: evenodd; stroke-opacity: 0;"/>
+			<text x="1512.2834645669293" y="1490.3705196850394" style="font-family: FenceCN; font-size: 6.8999999999999995px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,2980) scale(1,-1)">编号</text>
+			<text x="1608.6614173228347" y="1490.3705196850394" style="font-family: FenceCN; font-size: 6.8999999999999995px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,2980) scale(1,-1)">构件或材料</text>
+			<text x="1807.0866141732286" y="1490.3705196850394" style="font-family: FenceCN; font-size: 6.8999999999999995px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,2980) scale(1,-1)">规格/主要要求</text>
+			<text x="2104.724409448819" y="1490.3705196850394" style="font-family: FenceCN; font-size: 6.8999999999999995px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,2980) scale(1,-1)">材质及低温要求</text>
+			<rect x="1508.0314960629923" y="1397.48031496063" width="810.7086614173229" height="63.77952755905517" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 0; fill: rgb(100%,100%,100%); fill-rule: evenodd; stroke-opacity: 0;"/>
+			<text x="1512.2834645669293" y="1426.5909921259845" style="font-family: FenceCN; font-size: 6.0px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,2853) scale(1,-1)">P1</text>
+			<text x="1608.6614173228347" y="1426.5909921259845" style="font-family: FenceCN; font-size: 6.0px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,2853) scale(1,-1)">普通立柱</text>
+			<text x="1807.0866141732286" y="1426.5909921259845" style="font-family: FenceCN; font-size: 6.0px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,2853) scale(1,-1)">80×80×3.0，Lp=4200</text>
+			<text x="2104.724409448819" y="1426.5909921259845" style="font-family: FenceCN; font-size: 6.0px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,2853) scale(1,-1)">Q355E</text>
+			<rect x="1508.0314960629923" y="1333.7007874015749" width="810.7086614173229" height="63.77952755905517" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 0; fill: rgb(94%,94%,95%); fill-rule: evenodd; stroke-opacity: 0;"/>
+			<text x="1512.2834645669293" y="1362.8114645669293" style="font-family: FenceCN; font-size: 6.0px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,2725) scale(1,-1)">P2</text>
+			<text x="1608.6614173228347" y="1362.8114645669293" style="font-family: FenceCN; font-size: 6.0px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,2725) scale(1,-1)">转角/端部柱</text>
+			<text x="1807.0866141732286" y="1362.8114645669293" style="font-family: FenceCN; font-size: 6.0px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,2725) scale(1,-1)">100×100×3.0，Lp=4300</text>
+			<text x="2104.724409448819" y="1362.8114645669293" style="font-family: FenceCN; font-size: 6.0px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,2725) scale(1,-1)">Q355E</text>
+			<rect x="1508.0314960629923" y="1269.9212598425197" width="810.7086614173229" height="63.77952755905517" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 0; fill: rgb(100%,100%,100%); fill-rule: evenodd; stroke-opacity: 0;"/>
+			<text x="1512.2834645669293" y="1299.0319370078741" style="font-family: FenceCN; font-size: 6.0px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,2598) scale(1,-1)">P3</text>
+			<text x="1608.6614173228347" y="1299.0319370078741" style="font-family: FenceCN; font-size: 6.0px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,2598) scale(1,-1)">门洞收口柱</text>
+			<text x="1807.0866141732286" y="1299.0319370078741" style="font-family: FenceCN; font-size: 6.0px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,2598) scale(1,-1)">100×100×3.0，不承挂门扇</text>
+			<text x="2104.724409448819" y="1299.0319370078741" style="font-family: FenceCN; font-size: 6.0px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,2598) scale(1,-1)">Q355E</text>
+			<rect x="1508.0314960629923" y="1206.1417322834648" width="810.7086614173229" height="63.77952755905517" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 0; fill: rgb(94%,94%,95%); fill-rule: evenodd; stroke-opacity: 0;"/>
+			<text x="1512.2834645669293" y="1235.2524094488192" style="font-family: FenceCN; font-size: 6.0px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,2470) scale(1,-1)">F1</text>
+			<text x="1608.6614173228347" y="1235.2524094488192" style="font-family: FenceCN; font-size: 6.0px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,2470) scale(1,-1)">围栏边框</text>
+			<text x="1807.0866141732286" y="1235.2524094488192" style="font-family: FenceCN; font-size: 6.0px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,2470) scale(1,-1)">40×40×2.5</text>
+			<text x="2104.724409448819" y="1235.2524094488192" style="font-family: FenceCN; font-size: 6.0px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,2470) scale(1,-1)">Q355E</text>
+			<rect x="1508.0314960629923" y="1142.3622047244096" width="810.7086614173229" height="63.77952755905517" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 0; fill: rgb(100%,100%,100%); fill-rule: evenodd; stroke-opacity: 0;"/>
+			<text x="1512.2834645669293" y="1171.472881889764" style="font-family: FenceCN; font-size: 6.0px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,2342) scale(1,-1)">B1</text>
+			<text x="1608.6614173228347" y="1171.472881889764" style="font-family: FenceCN; font-size: 6.0px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,2342) scale(1,-1)">底横梁</text>
+			<text x="1807.0866141732286" y="1171.472881889764" style="font-family: FenceCN; font-size: 6.0px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,2342) scale(1,-1)">40×80×2.5</text>
+			<text x="2104.724409448819" y="1171.472881889764" style="font-family: FenceCN; font-size: 6.0px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,2342) scale(1,-1)">Q355E</text>
+			<rect x="1508.0314960629923" y="1078.5826771653544" width="810.7086614173229" height="63.77952755905517" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 0; fill: rgb(94%,94%,95%); fill-rule: evenodd; stroke-opacity: 0;"/>
+			<text x="1512.2834645669293" y="1107.6933543307089" style="font-family: FenceCN; font-size: 6.0px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,2215) scale(1,-1)">B2</text>
+			<text x="1608.6614173228347" y="1107.6933543307089" style="font-family: FenceCN; font-size: 6.0px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,2215) scale(1,-1)">中横梁</text>
+			<text x="1807.0866141732286" y="1107.6933543307089" style="font-family: FenceCN; font-size: 6.0px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,2215) scale(1,-1)">40×40×2.5</text>
+			<text x="2104.724409448819" y="1107.6933543307089" style="font-family: FenceCN; font-size: 6.0px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,2215) scale(1,-1)">Q355E</text>
+			<rect x="1508.0314960629923" y="1014.8031496062994" width="810.7086614173229" height="63.779527559055055" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 0; fill: rgb(100%,100%,100%); fill-rule: evenodd; stroke-opacity: 0;"/>
+			<text x="1512.2834645669293" y="1043.9138267716537" style="font-family: FenceCN; font-size: 6.0px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,2087) scale(1,-1)">C1</text>
+			<text x="1608.6614173228347" y="1043.9138267716537" style="font-family: FenceCN; font-size: 6.0px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,2087) scale(1,-1)">中竖撑</text>
+			<text x="1807.0866141732286" y="1043.9138267716537" style="font-family: FenceCN; font-size: 6.0px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,2087) scale(1,-1)">40×40×2.5</text>
+			<text x="2104.724409448819" y="1043.9138267716537" style="font-family: FenceCN; font-size: 6.0px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,2087) scale(1,-1)">Q355E</text>
+			<rect x="1508.0314960629923" y="951.0236220472442" width="810.7086614173229" height="63.77952755905517" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 0; fill: rgb(94%,94%,95%); fill-rule: evenodd; stroke-opacity: 0;"/>
+			<text x="1512.2834645669293" y="980.1342992125986" style="font-family: FenceCN; font-size: 6.0px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,1960) scale(1,-1)">M1</text>
+			<text x="1608.6614173228347" y="980.1342992125986" style="font-family: FenceCN; font-size: 6.0px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,1960) scale(1,-1)">菱形钢板网</text>
+			<text x="1807.0866141732286" y="980.1342992125986" style="font-family: FenceCN; font-size: 6.0px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,1960) scale(1,-1)">板厚4.0，网孔50×50</text>
+			<text x="2104.724409448819" y="980.1342992125986" style="font-family: FenceCN; font-size: 6.0px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,1960) scale(1,-1)">成品满足-40℃使用</text>
+			<rect x="1508.0314960629923" y="887.244094488189" width="810.7086614173229" height="63.77952755905517" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 0; fill: rgb(100%,100%,100%); fill-rule: evenodd; stroke-opacity: 0;"/>
+			<text x="1512.2834645669293" y="916.3547716535435" style="font-family: FenceCN; font-size: 6.0px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,1832) scale(1,-1)">M2</text>
+			<text x="1608.6614173228347" y="916.3547716535435" style="font-family: FenceCN; font-size: 6.0px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,1832) scale(1,-1)">弧形防攀网</text>
+			<text x="1807.0866141732286" y="916.3547716535435" style="font-family: FenceCN; font-size: 6.0px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,1832) scale(1,-1)">板厚1.2，高400</text>
+			<text x="2104.724409448819" y="916.3547716535435" style="font-family: FenceCN; font-size: 6.0px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,1832) scale(1,-1)">成品满足-40℃使用</text>
+			<rect x="1508.0314960629923" y="823.464566929134" width="810.7086614173229" height="63.77952755905517" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 0; fill: rgb(94%,94%,95%); fill-rule: evenodd; stroke-opacity: 0;"/>
+			<text x="1512.2834645669293" y="852.5752440944883" style="font-family: FenceCN; font-size: 6.0px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,1705) scale(1,-1)">BL1</text>
+			<text x="1608.6614173228347" y="852.5752440944883" style="font-family: FenceCN; font-size: 6.0px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,1705) scale(1,-1)">连接螺栓</text>
+			<text x="1807.0866141732286" y="852.5752440944883" style="font-family: FenceCN; font-size: 6.0px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,1705) scale(1,-1)">M12，防松、防拆</text>
+			<text x="2104.724409448819" y="852.5752440944883" style="font-family: FenceCN; font-size: 6.0px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,1705) scale(1,-1)">成品满足-40℃使用</text>
+			<rect x="1508.0314960629923" y="759.6850393700788" width="810.7086614173229" height="63.77952755905517" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 0; fill: rgb(100%,100%,100%); fill-rule: evenodd; stroke-opacity: 0;"/>
+			<text x="1512.2834645669293" y="788.7957165354333" style="font-family: FenceCN; font-size: 6.0px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,1577) scale(1,-1)">CP1</text>
+			<text x="1608.6614173228347" y="788.7957165354333" style="font-family: FenceCN; font-size: 6.0px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,1577) scale(1,-1)">柱帽/封板</text>
+			<text x="1807.0866141732286" y="788.7957165354333" style="font-family: FenceCN; font-size: 6.0px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,1577) scale(1,-1)">满焊封闭、排水可靠</text>
+			<text x="2104.724409448819" y="788.7957165354333" style="font-family: FenceCN; font-size: 6.0px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,1577) scale(1,-1)">成品满足-40℃使用</text>
+			<rect x="1508.0314960629923" y="759.6850393700788" width="810.7086614173229" height="765.3543307086616" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.5; fill: none; fill-rule: evenodd;"/>
+			<path d="M 1604.409449,759.685039 L 1604.409449,1525.03937 Z" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 1802.834646,759.685039 L 1802.834646,1525.03937 Z" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 2100.472441,759.685039 L 2100.472441,1525.03937 Z" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 1508.031496,1461.259843 L 2318.740157,1461.259843 Z" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 1508.031496,1397.480315 L 2318.740157,1397.480315 Z" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 1508.031496,1333.700787 L 2318.740157,1333.700787 Z" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 1508.031496,1269.92126 L 2318.740157,1269.92126 Z" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 1508.031496,1206.141732 L 2318.740157,1206.141732 Z" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 1508.031496,1142.362205 L 2318.740157,1142.362205 Z" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 1508.031496,1078.582677 L 2318.740157,1078.582677 Z" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 1508.031496,1014.80315 L 2318.740157,1014.80315 Z" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 1508.031496,951.023622 L 2318.740157,951.023622 Z" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 1508.031496,887.244094 L 2318.740157,887.244094 Z" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 1508.031496,823.464567 L 2318.740157,823.464567 Z" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<rect x="1508.0314960629923" y="708.6614173228347" width="810.7086614173229" height="19.842519685039406" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.45; fill: rgb(91%,94%,98%); fill-rule: evenodd;"/>
+			<text x="1516.5354330708662" y="713.4803149606299" style="font-family: FenceCN; font-size: 9.6px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,1426) scale(1,-1)">4  制作、焊接与防腐要求</text>
+			<rect x="1508.0314960629923" y="636.5804274465693" width="810.7086614173229" height="72.08098987626545" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 0; fill: rgb(91%,94%,98%); fill-rule: evenodd; stroke-opacity: 0;"/>
+			<text x="1512.2834645669293" y="669.7491995500563" style="font-family: FenceCN; font-size: 7.1px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,1339) scale(1,-1)">序号</text>
+			<text x="1608.6614173228347" y="669.7491995500563" style="font-family: FenceCN; font-size: 7.1px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,1339) scale(1,-1)">控制要求</text>
+			<rect x="1508.0314960629923" y="564.4994375703038" width="810.7086614173229" height="72.08098987626545" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 0; fill: rgb(100%,100%,100%); fill-rule: evenodd; stroke-opacity: 0;"/>
+			<text x="1512.2834645669293" y="597.6682096737909" style="font-family: FenceCN; font-size: 6.2px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,1195) scale(1,-1)">1</text>
+			<text x="1608.6614173228347" y="597.6682096737909" style="font-family: FenceCN; font-size: 6.2px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,1195) scale(1,-1)">Q355E构件须有炉批号、质量证明文件及材料标识；薄壁型材母材牌号可追溯。</text>
+			<rect x="1508.0314960629923" y="492.4184476940384" width="810.7086614173229" height="72.08098987626545" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 0; fill: rgb(94%,94%,95%); fill-rule: evenodd; stroke-opacity: 0;"/>
+			<text x="1512.2834645669293" y="525.5872197975254" style="font-family: FenceCN; font-size: 6.2px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,1051) scale(1,-1)">2</text>
+			<text x="1608.6614173228347" y="525.5872197975254" style="font-family: FenceCN; font-size: 6.2px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,1051) scale(1,-1)">型材壁厚、网片板厚按合同抽检；负偏差不得超出产品标准允许值。</text>
+			<rect x="1508.0314960629923" y="420.337457817773" width="810.7086614173229" height="72.0809898762655" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 0; fill: rgb(100%,100%,100%); fill-rule: evenodd; stroke-opacity: 0;"/>
+			<text x="1512.2834645669293" y="453.50622992126006" style="font-family: FenceCN; font-size: 6.2px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,907) scale(1,-1)">3</text>
+			<text x="1608.6614173228347" y="453.50622992126006" style="font-family: FenceCN; font-size: 6.2px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,907) scale(1,-1)">焊口连续、饱满，无裂纹、烧穿、夹渣；封闭构件端部满焊封口。</text>
+			<rect x="1508.0314960629923" y="348.2564679415075" width="810.7086614173229" height="72.08098987626545" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 0; fill: rgb(94%,94%,95%); fill-rule: evenodd; stroke-opacity: 0;"/>
+			<text x="1512.2834645669293" y="381.4252400449945" style="font-family: FenceCN; font-size: 6.2px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,762) scale(1,-1)">4</text>
+			<text x="1608.6614173228347" y="381.4252400449945" style="font-family: FenceCN; font-size: 6.2px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,762) scale(1,-1)">焊后清渣、打磨并修补防腐层；现场切割处按同体系补涂，不得仅涂面漆。</text>
+			<rect x="1508.0314960629923" y="276.175478065242" width="810.7086614173229" height="72.0809898762655" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 0; fill: rgb(100%,100%,100%); fill-rule: evenodd; stroke-opacity: 0;"/>
+			<text x="1512.2834645669293" y="309.34425016872905" style="font-family: FenceCN; font-size: 6.2px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,618) scale(1,-1)">5</text>
+			<text x="1608.6614173228347" y="309.34425016872905" style="font-family: FenceCN; font-size: 6.2px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,618) scale(1,-1)">热浸镀锌或合同确认的等效防腐体系须提供批次证明；外观应连续完整。</text>
+			<rect x="1508.0314960629923" y="204.09448818897653" width="810.7086614173229" height="72.0809898762655" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 0; fill: rgb(94%,94%,95%); fill-rule: evenodd; stroke-opacity: 0;"/>
+			<text x="1512.2834645669293" y="237.26326029246357" style="font-family: FenceCN; font-size: 6.2px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,474) scale(1,-1)">6</text>
+			<text x="1608.6614173228347" y="237.26326029246357" style="font-family: FenceCN; font-size: 6.2px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,474) scale(1,-1)">面板与立柱连接采用BL1螺栓，外侧不得形成便于拆卸的紧固端。</text>
+			<rect x="1508.0314960629923" y="204.0944881889764" width="810.7086614173229" height="504.5669291338583" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.5; fill: none; fill-rule: evenodd;"/>
+			<path d="M 1604.409449,204.094488 L 1604.409449,708.661417 Z" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 1508.031496,636.580427 L 2318.740157,636.580427 Z" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 1508.031496,564.499438 L 2318.740157,564.499438 Z" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 1508.031496,492.418448 L 2318.740157,492.418448 Z" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 1508.031496,420.337458 L 2318.740157,420.337458 Z" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 1508.031496,348.256468 L 2318.740157,348.256468 Z" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<path d="M 1508.031496,276.175478 L 2318.740157,276.175478 Z" style="stroke: rgb(9%,12%,16%); stroke-linecap: butt; stroke-width: 0.25;"/>
+			<rect x="62.36220472440945" y="204.0944881889764" width="1417.3228346456694" height="235.2755905511811" style="stroke: rgb(70%,14%,11%); stroke-linecap: butt; stroke-width: 0.6; fill: rgb(98%,90%,90%); fill-rule: evenodd;"/>
+			<text x="82.20472440944883" y="402.51968503937013" style="font-family: FenceCN; font-size: 8.6px;fill: rgb(70%,14%,11%); stroke:none;" transform="translate(0,805) scale(1,-1)">施工与验收关键点</text>
+			<text x="82.20472440944883" y="368.5039370078741" style="font-family: FenceCN; font-size: 6.7px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,737) scale(1,-1)">① 888m为暂定工程量，实际长度按双方现场复测并签认的围栏中心线长度结算。</text>
+			<text x="82.20472440944883" y="331.65354330708664" style="font-family: FenceCN; font-size: 6.7px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,663) scale(1,-1)">② 标准柱中心距不大于3000；遇转角、端部、门洞、沟谷、坡地时按J-03采用加强节点。</text>
+			<text x="82.20472440944883" y="294.80314960629926" style="font-family: FenceCN; font-size: 6.7px;fill: rgb(9%,12%,16%); stroke:none;" transform="translate(0,589) scale(1,-1)">③ 网片安装应顺直、无明显翘曲；同一立面柱顶高差及线形偏差按合同验收条款控制。</text>
+			<text x="82.20472440944883" y="257.9527559055118" style="font-family: FenceCN; font-size: 7.3px;fill: rgb(70%,14%,11%); stroke:none;" transform="translate(0,515) scale(1,-1)">④ 未经书面确认，不得以Q355C、Q355D、Q235C或Q235D替代本图明确的Q355E构件。</text>
+		</g>
+	</g>
+</svg>
