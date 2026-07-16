@@ -340,6 +340,37 @@ class ContractV10ReleaseTests(unittest.TestCase):
             with self.subTest(term=term):
                 self.assertIn(term, text)
 
+    def test_v10_checklist_has_exact_six_stage_structure(self) -> None:
+        text = read_utf8(CHECKLIST_V10)
+        stages = (
+            "## 阶段一　合同签署及申请预付款前",
+            "## 阶段二　预付款后至90日前置期届满前",
+            "## 阶段三　采购、加工或订货前",
+            "## 阶段四　开工及隐蔽施工前",
+            "## 阶段五　施工过程及付款节点",
+            "## 阶段六　竣工、结算及保修",
+        )
+        self.assertEqual(
+            [line for line in text.splitlines() if line.startswith("## 阶段")],
+            list(stages),
+        )
+        self.assertEqual(
+            text.count(
+                "| 确认事项 | V1.0要求 | 证据/填写栏 | 甲方本人 | "
+                "乙方盖章 | 最迟节点 |"
+            ),
+            6,
+        )
+
+    def test_v10_checklist_preserves_exact_progress_payment_gate(self) -> None:
+        text = read_utf8(CHECKLIST_V10)
+        exact_gate = (
+            "不存在在不适用条件下采用FD-01、未关闭的净差签证或未整改的"
+            "重大质量、安全或耐久性问题"
+        )
+        self.assertIn(exact_gate, text)
+        self.assertNotIn("且无约定未关闭问题", text)
+
     def test_contractor_summary_has_complete_comparison(self) -> None:
         text = read_utf8(SUMMARY_V10)
         self.assertIn("本摘要不替代正式合同", text)
@@ -369,6 +400,60 @@ class ContractV10ReleaseTests(unittest.TestCase):
             "安全责任",
             "争议解决",
         )
-        for row in rows:
-            with self.subTest(row=row):
-                self.assertIn(f"| {row} |", text)
+        comparison = text.split(
+            "## 七、原始版本与V1.0正式版比较", 1
+        )[1].split("## 八、签署前核对", 1)[0]
+        data_lines = [
+            line
+            for line in comparison.splitlines()
+            if line.startswith("|")
+            and not line.startswith("| 比较事项 |")
+            and not line.startswith("|---")
+        ]
+        self.assertEqual(len(data_lines), 20)
+        self.assertEqual(
+            [line.split("|")[1].strip() for line in data_lines],
+            list(rows),
+        )
+        for line in data_lines:
+            with self.subTest(line=line):
+                self.assertEqual(len(line.split("|")[1:-1]), 4)
+
+    def test_contractor_summary_locks_facts_and_balanced_exceptions(self) -> None:
+        text = read_utf8(SUMMARY_V10)
+        conclusion = text.split("## 一、先看结论", 1)[1].split(
+            "## 二、乙方分阶段动作", 1
+        )[0]
+        for term in (
+            "294,523.16元",
+            "331.67元/米",
+            "90日历天",
+            "35日历天",
+            "−45℃至+43℃",
+            "2%",
+            "1%",
+            "耐久性升级",
+            "特殊基础",
+            "最终结算价通常高于原报价基准价",
+            "不因此产生情势变更或显失公平的抗辩",
+            "乙方仍可核验价格",
+            "至少两家供应商或市场价格的书面依据",
+            "依法解决争议",
+        ):
+            with self.subTest(term=term):
+                self.assertIn(term, conclusion)
+
+        for initial_fact in (
+            "30%预付款＋30%材料进场款＋竣工付至97%",
+            "3%，在整体1年质保期满后一次性支付",
+            "总工期20天",
+            "主要规定完工后的现场验收",
+            "增项以双方签字签证单确认数量、单价及金额",
+        ):
+            with self.subTest(initial_fact=initial_fact):
+                self.assertIn(initial_fact, text)
+
+        self.assertIn(
+            "法律规定或制造商承诺更长期限的，从其规定或承诺",
+            text,
+        )
