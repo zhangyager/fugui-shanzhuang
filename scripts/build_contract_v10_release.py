@@ -811,6 +811,8 @@ def build_docx(text: str, output: Path) -> Path:
         if paragraph.text == _SIGNATURE_MARKER:
             paragraph.paragraph_format.page_break_before = True
             signature_mode = True
+        if paragraph.text == "补充要求：":
+            paragraph.paragraph_format.keep_with_next = True
         if signature_mode:
             paragraph.paragraph_format.keep_with_next = True
             paragraph.paragraph_format.keep_together = True

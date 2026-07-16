@@ -11,6 +11,7 @@ from zipfile import ZipFile
 
 from docx import Document
 from docx.oxml.ns import qn
+from pypdf import PdfReader
 
 from scripts import build_contract_v10_release as release
 from scripts.build_contract_v10_release import (
@@ -27,10 +28,12 @@ SUMMARY_V10 = ROOT / "围栏工程" / "围栏施工合同V1.0乙方核心内容�
 WORKTREE_ORIGINAL = ROOT / "围栏工程" / "_orig_20260714.txt"
 DONOT_OVERWRITE = ROOT / "围栏工程" / "耐久性设计补充要求.md"
 SCRIPT = ROOT / "scripts" / "build_contract_v10_release.py"
+EXPORT_SCRIPT = ROOT / "scripts" / "export_docx_pdf.ps1"
 CONTRACT_TMP = ROOT / "tmp" / "contract-v10"
 DRAWING_PDF = ROOT / "output" / "pdf" / "J-01_围栏标准立面及材料构造图.pdf"
 DRAWING_PREVIEW = ROOT / "tmp" / "pdfs" / "fence-drawings-page-1.png"
 DOCX_OUT = ROOT / "围栏工程" / "围栏施工合同V1.0正式版.docx"
+PDF_OUT = ROOT / "围栏工程" / "围栏施工合同V1.0正式版.pdf"
 
 V10_SHA256 = "90354BD45F60AA0758B3EA00F52C99EECD3F44B1F74B9778770FE70F93312CC7"
 OLD_CHECKLIST_SHA256 = "13FF7AFB27C673BBD294352DA666A81CE5574611A61208673B93726D429711CA"
@@ -113,6 +116,43 @@ class ContractV10ReleaseTests(unittest.TestCase):
                 self.assertIn(term, text)
         self.assertNotIn("本合同V0.9正文", text)
         self.assertGreaterEqual(len(doc.tables), 10)
+
+    def test_pdf_release_text_and_page_count(self) -> None:
+        reader = PdfReader(str(PDF_OUT))
+        text = "\n".join(page.extract_text() or "" for page in reader.pages)
+        compact_text = "".join(text.split())
+        self.assertGreaterEqual(len(reader.pages), 10)
+        for term in (
+            "围栏施工合同",
+            "V1.0正式版",
+            "294,523.16",
+            "90日历天",
+            "−45℃",
+            "附件3",
+        ):
+            with self.subTest(term=term):
+                self.assertIn(term, compact_text)
+        self.assertNotIn("本合同V0.9正文", compact_text)
+
+    def test_word_export_script_has_required_publication_controls(self) -> None:
+        script = read_utf8(EXPORT_SCRIPT)
+        for term in (
+            "[string]$InputDocx",
+            "[string]$OutputPdf",
+            "Resolve-Path",
+            "SysWOW64\\cscript.exe",
+            'CreateObject("Word.Application")',
+            "word.Visible = False",
+            "word.DisplayAlerts = 0",
+            "word.Documents.Open(inputPath, False, True)",
+            "document.Fields.Update",
+            "document.ExportAsFixedFormat outputPath, 17",
+            "document.Close False",
+            "word.Quit",
+            "100KB",
+        ):
+            with self.subTest(term=term):
+                self.assertIn(term, script)
 
     def test_parse_markdown_blocks_recognizes_required_block_kinds(self) -> None:
         sample = """# 标题
@@ -221,6 +261,8 @@ class ContractV10ReleaseTests(unittest.TestCase):
                     self.assertTrue(paragraph.paragraph_format.page_break_before)
                 if paragraph.text == "（以下为签署页，无正文）":
                     self.assertTrue(paragraph.paragraph_format.page_break_before)
+                    self.assertTrue(paragraph.paragraph_format.keep_with_next)
+                if paragraph.text == "补充要求：":
                     self.assertTrue(paragraph.paragraph_format.keep_with_next)
             styles_by_text = {
                 paragraph.text: paragraph.style.name for paragraph in doc.paragraphs
