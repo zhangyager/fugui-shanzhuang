@@ -71,7 +71,9 @@ class BuildContractV11ReleaseTests(unittest.TestCase):
 
             with ZipFile(output) as package:
                 media = [name for name in package.namelist() if name.startswith("word/media/")]
+                numbering_xml = package.read("word/numbering.xml").decode("utf-8")
             self.assertEqual(len(media), 3)
+            self.assertGreaterEqual(numbering_xml.count("w:startOverride"), 48)
 
     def test_body_only_docx_has_no_drawing_media(self) -> None:
         with TemporaryDirectory() as temp_dir:

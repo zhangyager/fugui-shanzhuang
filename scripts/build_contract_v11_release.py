@@ -128,6 +128,25 @@ def _set_page_field(paragraph) -> None:
     _set_run_font(suffix, "宋体", 9)
 
 
+def _add_number_instance_with_restart(numbering, abstract_id: int) -> int:
+    """Create a list instance that Word must restart at 1 for each article."""
+    num_id = layout._next_numbering_id(numbering)
+    num = OxmlElement("w:num")
+    num.set(qn("w:numId"), str(num_id))
+    abstract_ref = OxmlElement("w:abstractNumId")
+    abstract_ref.set(qn("w:val"), str(abstract_id))
+    num.append(abstract_ref)
+    for level in range(3):
+        override = OxmlElement("w:lvlOverride")
+        override.set(qn("w:ilvl"), str(level))
+        start = OxmlElement("w:startOverride")
+        start.set(qn("w:val"), "1")
+        override.append(start)
+        num.append(override)
+    numbering.append(num)
+    return num_id
+
+
 def _configure_contract_identity(doc: DocumentObject) -> None:
     doc.core_properties.title = "围栏工程施工合同1.1正式版"
     doc.core_properties.subject = "围栏工程施工合同及合同施工图"
@@ -214,7 +233,9 @@ def _add_drawing_section(
     image_paragraph.paragraph_format.space_before = Pt(0)
     image_paragraph.paragraph_format.space_after = Pt(0)
     image_paragraph.paragraph_format.line_spacing = 1
-    image_paragraph.add_run().add_picture(str(image_path), width=Mm(385))
+    # Word reserves additional line-box height around inline drawings; 360 mm
+    # keeps the A1 image, title and note together on one A3 landscape page.
+    image_paragraph.add_run().add_picture(str(image_path), width=Mm(360))
 
 
 def _atomic_save(doc: DocumentObject, output: Path) -> None:
@@ -275,9 +296,11 @@ def build_docx(
     # 1.1 attachment range widened to include the drawing directory.
     original_attachment_pattern = layout._ATTACHMENT_RE
     original_party_headings = layout._PARTY_HEADINGS
+    original_add_number_instance = layout._add_number_instance
     try:
         layout._ATTACHMENT_RE = re.compile(r"^附件[1-4][　\s]")
         layout._PARTY_HEADINGS = {"甲方（发包人）", "乙方（承包人）"}
+        layout._add_number_instance = _add_number_instance_with_restart
         with TemporaryDirectory() as temp_dir:
             base_path = Path(temp_dir) / "body.docx"
             layout.build_docx(canonical, base_path)
@@ -285,6 +308,7 @@ def build_docx(
     finally:
         layout._ATTACHMENT_RE = original_attachment_pattern
         layout._PARTY_HEADINGS = original_party_headings
+        layout._add_number_instance = original_add_number_instance
 
     _postprocess_body(doc)
     _configure_contract_identity(doc)
