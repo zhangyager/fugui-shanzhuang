@@ -18,6 +18,8 @@ from scripts.build_contract_v10_release import (
 ROOT = Path(__file__).resolve().parents[1]
 V10 = ROOT / "围栏工程" / "围栏施工合同V1.0.md"
 OLD_CHECKLIST = ROOT / "围栏工程" / "转施工版前甲乙双方确认清单.md"
+CHECKLIST_V10 = ROOT / "围栏工程" / "转施工版前甲乙双方确认清单V1.0.md"
+SUMMARY_V10 = ROOT / "围栏工程" / "围栏施工合同V1.0乙方核心内容摘要.md"
 WORKTREE_ORIGINAL = ROOT / "围栏工程" / "_orig_20260714.txt"
 DONOT_OVERWRITE = ROOT / "围栏工程" / "耐久性设计补充要求.md"
 SCRIPT = ROOT / "scripts" / "build_contract_v10_release.py"
@@ -318,3 +320,55 @@ class ContractV10ReleaseTests(unittest.TestCase):
             self.assert_single_line_error(returncode, stderr.getvalue())
             self.assertEqual(output.read_text(encoding="utf-8"), "existing")
             self.assertEqual([path.name for path in temp.iterdir()], [output.name])
+
+    def test_v10_checklist_covers_new_controls(self) -> None:
+        text = read_utf8(CHECKLIST_V10)
+        for term in (
+            "15%",
+            "25%",
+            "至少两家供应商",
+            "关键受力/焊接节点",
+            "次要连接及网材构件",
+            "−45℃至+43℃",
+            "90日历天",
+            "30%保函路径",
+            "20%无保函路径",
+            "3%履约保证金",
+            "2%",
+            "1%",
+        ):
+            with self.subTest(term=term):
+                self.assertIn(term, text)
+
+    def test_contractor_summary_has_complete_comparison(self) -> None:
+        text = read_utf8(SUMMARY_V10)
+        self.assertIn("本摘要不替代正式合同", text)
+        self.assertIn(
+            "| 比较事项 | 原始版本 | V1.0正式版 | 对乙方的实际影响/应对 |",
+            text,
+        )
+        rows = (
+            "合同主体",
+            "文件体系",
+            "工程价款",
+            "税票口径",
+            "付款路径及担保",
+            "质量保证金",
+            "工期及前置期",
+            "图纸状态",
+            "主立柱管长口径",
+            "材料低温性能",
+            "混凝土耐久性",
+            "防腐与检测",
+            "结构复核",
+            "隐蔽验收",
+            "工程变更签证",
+            "竣工资料",
+            "保修",
+            "违约责任",
+            "安全责任",
+            "争议解决",
+        )
+        for row in rows:
+            with self.subTest(row=row):
+                self.assertIn(f"| {row} |", text)
