@@ -365,9 +365,21 @@ class ContractV10ReleaseTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "本合同V0.9正文.*2"):
             normalize_contract_text(f"{source}\n> 历史引文：本合同V0.9正文。\n")
 
+    def test_normalize_contract_text_rejects_relocated_approved_fragment(self) -> None:
+        source = read_utf8(V10)
+        relocated = source.replace(
+            "（2）本合同V0.9正文；",
+            "（2）本合同V1.0正文；",
+            1,
+        )
+        relocated += "\n> 历史引文：本合同V0.9正文。\n"
+        self.assertEqual(relocated.count("本合同V0.9正文"), 1)
+        with self.assertRaisesRegex(ValueError, "source text SHA256"):
+            normalize_contract_text(relocated)
+
     def test_normalize_contract_text_rejects_temperature_residue_variants(self) -> None:
         source = read_utf8(V10)
-        for residue in ("-43℃", "−43 ℃", "−43°C"):
+        for residue in ("-43℃", "−43 ℃", "−43°C", "–43℃", "－43℃"):
             with self.subTest(residue=residue):
                 with self.assertRaisesRegex(ValueError, "release residue"):
                     normalize_contract_text(f"{source}\n{residue}\n")
@@ -444,6 +456,15 @@ class ContractV10ReleaseTests(unittest.TestCase):
             self.assert_single_line_error(result.returncode, result.stderr)
             self.assertFalse(output.exists())
 
+    def test_cli_requires_normalize_only_when_output_is_provided(self) -> None:
+        output = CONTRACT_TMP / "missing-normalize-only.md"
+        stderr = StringIO()
+        with redirect_stderr(stderr):
+            returncode = release.main(["--output", str(output)])
+        self.assert_single_line_error(returncode, stderr.getvalue())
+        self.assertIn("--normalize-only requires --output", stderr.getvalue())
+        self.assertFalse(output.exists())
+
     def test_cli_success_creates_parent_and_writes_exact_lf_text(self) -> None:
         CONTRACT_TMP.mkdir(parents=True, exist_ok=True)
         with TemporaryDirectory(dir=CONTRACT_TMP) as temp_dir:
@@ -499,8 +520,15 @@ class ContractV10ReleaseTests(unittest.TestCase):
             )
             output = temp / "normalized.md"
             changed_sha = _sha256(changed_source.read_bytes()).hexdigest().upper()
+            changed_text_sha = _sha256(
+                read_utf8(changed_source).encode("utf-8")
+            ).hexdigest().upper()
             stderr = StringIO()
-            with patch.object(release, "V10_SOURCE_SHA256", changed_sha):
+            with patch.object(release, "V10_SOURCE_SHA256", changed_sha), patch.object(
+                release,
+                "V10_SOURCE_TEXT_SHA256",
+                changed_text_sha,
+            ):
                 with redirect_stderr(stderr):
                     returncode = release.main(
                         ["--normalize-only", "--output", str(output)],
@@ -573,6 +601,7 @@ class ContractV10ReleaseTests(unittest.TestCase):
             "30%保函路径",
             "20%无保函路径",
             "3%履约保证金",
+            "25年设计使用年限目标",
             "2%",
             "1%",
         ):

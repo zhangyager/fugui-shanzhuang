@@ -26,6 +26,7 @@ ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_SOURCE = ROOT / "围栏工程" / "围栏施工合同V1.0.md"
 DEFAULT_DOCX = ROOT / "围栏工程" / "围栏施工合同V1.0正式版.docx"
 V10_SOURCE_SHA256 = "90354BD45F60AA0758B3EA00F52C99EECD3F44B1F74B9778770FE70F93312CC7"
+V10_SOURCE_TEXT_SHA256 = "2DD1BAD25E60342E121AB69F1C23414FC865C4E432C6BB4AB642B6F02CF6FEA2"
 ALLOWED_OUTPUT_ROOT = (ROOT / "tmp" / "contract-v10").resolve()
 PROTECTED_INPUTS = frozenset(
     path.resolve()
@@ -59,7 +60,9 @@ FORBIDDEN_RELEASE_RESIDUE = (
     "V0.9附件2技术要求",
     "其与V0.9正文",
 )
-FORBIDDEN_TEMPERATURE_PATTERN = re.compile(r"(?:-|−)\s*43\s*(?:℃|°C)")
+FORBIDDEN_TEMPERATURE_PATTERN = re.compile(
+    r"(?:-|−|‐|‑|‒|–|—)\s*43\s*(?:℃|°C)"
+)
 APPROVED_NORMALIZED_SHA256 = "F69709C37D65C6FAEA4CCB1D0947D0F74831E093A79A589B32D432417F55F207"
 
 FACT_SPECS = (
@@ -912,6 +915,7 @@ def audit_docx(path: Path) -> dict[str, int]:
 
 
 def normalize_contract_text(source: str) -> str:
+    canonical_source = source.replace("\r\n", "\n").replace("\r", "\n")
     title_matches = TITLE_PATTERN.findall(source)
     if len(title_matches) != 1:
         raise ValueError(
@@ -929,11 +933,19 @@ def normalize_contract_text(source: str) -> str:
     for old, new, _expected_count in RELEASE_REPLACEMENTS:
         text = text.replace(old, new)
     residue = [item for item in FORBIDDEN_RELEASE_RESIDUE if item in text]
-    temperature_residue = FORBIDDEN_TEMPERATURE_PATTERN.search(text)
+    temperature_residue = FORBIDDEN_TEMPERATURE_PATTERN.search(
+        unicodedata.normalize("NFKC", text)
+    )
     if temperature_residue:
         residue.append(temperature_residue.group(0))
     if residue:
         raise ValueError(f"release residue: {residue}")
+    source_text_sha256 = sha256(canonical_source.encode("utf-8")).hexdigest().upper()
+    if source_text_sha256 != V10_SOURCE_TEXT_SHA256:
+        raise ValueError(
+            "source text SHA256 mismatch: "
+            f"expected {V10_SOURCE_TEXT_SHA256}, found {source_text_sha256}"
+        )
     return text
 
 
