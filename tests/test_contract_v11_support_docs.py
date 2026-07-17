@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import unittest
 from pathlib import Path
+from tempfile import TemporaryDirectory
 
 from scripts import build_contract_v11_support_docs as builder
 
@@ -19,12 +20,18 @@ class ContractV11SupportDocsTests(unittest.TestCase):
             self.assertIn("V1.1", text.splitlines()[0])
 
     def test_build_all_creates_native_docx_files(self) -> None:
-        outputs = builder.build_all(build_pdf=False)
-        self.assertEqual(len(outputs), 2)
-        for path in outputs:
-            self.assertEqual(path.suffix, ".docx")
-            self.assertTrue(path.exists())
-            self.assertGreater(path.stat().st_size, 25_000)
+        original_out = builder.OUT
+        with TemporaryDirectory() as tmpdir:
+            builder.OUT = Path(tmpdir)
+            try:
+                outputs = builder.build_all(build_pdf=False)
+                self.assertEqual(len(outputs), 2)
+                for path in outputs:
+                    self.assertEqual(path.suffix, ".docx")
+                    self.assertTrue(path.exists())
+                    self.assertGreater(path.stat().st_size, 25_000)
+            finally:
+                builder.OUT = original_out
 
 
 if __name__ == "__main__":
